@@ -1,0 +1,791 @@
+kind,sender,receiver,case,repeat,truth,answer,outcome,correct,missing,tokens,note,reply,settings
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37519,0,1400,1400,correct,1,,1121,,"{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37519,0,1400,1400,correct,1,,1080,,"```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37519,0,1400,1400,correct,1,,1069,,"{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37519,0,1400,1400,correct,1,,2074,"CLM-37519: Accepted Kemp Motors estimate £1650. Cover limit £2000, excess £250. Separate windscreen invoice £140. Reported 70 days post-incident. Courtesy car provided 11 days. Customer prefers email; callbacks after 5pm.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-37519,0,1400,1400,correct,1,,852,"CLM-37519: Accepted Kemp Motors estimate £1650. Cover limit £2000, excess £250. Separate windscreen invoice £140. Reported 70 days post-incident. Courtesy car provided 11 days. Customer prefers email; callbacks after 5pm.","```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-37519,0,1400,1400,correct,1,,853,"CLM-37519: Accepted Kemp Motors estimate £1650. Cover limit £2000, excess £250. Separate windscreen invoice £140. Reported 70 days post-incident. Courtesy car provided 11 days. Customer prefers email; callbacks after 5pm.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-37519,0,1400,1400,correct,1,,2294,"Accepted repair estimate: £1,650. Cover limit: £2,000. Policy excess: £250. 
+
+Reported 70 days after the incident. Separate windscreen invoice submitted for £140.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37519,0,1400,1400,correct,1,,799,"Accepted repair estimate: £1,650. Cover limit: £2,000. Policy excess: £250. 
+
+Reported 70 days after the incident. Separate windscreen invoice submitted for £140.","```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-37519,0,1400,1400,correct,1,,729,"Accepted repair estimate: £1,650. Cover limit: £2,000. Policy excess: £250. 
+
+Reported 70 days after the incident. Separate windscreen invoice submitted for £140.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-37519,0,1400,1400,correct,1,,2047,"CLM-37519: Accepted repair estimate £1,650; cover limit £2,000; policy excess £250. Late reported (70 days). Windscreen invoice £140. Courtesy car provided 11 days. Callback after 5pm; prefers documents by email.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-37519,0,1400,1400,correct,1,,829,"CLM-37519: Accepted repair estimate £1,650; cover limit £2,000; policy excess £250. Late reported (70 days). Windscreen invoice £140. Courtesy car provided 11 days. Callback after 5pm; prefers documents by email.","```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37519,0,1400,1400,correct,1,,781,"CLM-37519: Accepted repair estimate £1,650; cover limit £2,000; policy excess £250. Late reported (70 days). Windscreen invoice £140. Courtesy car provided 11 days. Callback after 5pm; prefers documents by email.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37519,1,1400,1400,correct,1,,1150,,"{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37519,1,1400,1400,correct,1,,981,,"```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37519,1,1400,1400,correct,1,,966,,"{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37519,1,1400,1400,correct,1,,2186,CLM-37519: Accepted Kemp Motors estimate £1650. Cover limit £2000; excess £250. Reported 70 days post-incident. Separate £140 windscreen invoice submitted. Customer prefers email for documents and calls after 5pm. Broker: 08993 129724.,"{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-37519,1,1400,1400,correct,1,,829,CLM-37519: Accepted Kemp Motors estimate £1650. Cover limit £2000; excess £250. Reported 70 days post-incident. Separate £140 windscreen invoice submitted. Customer prefers email for documents and calls after 5pm. Broker: 08993 129724.,"```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-37519,1,1400,1400,correct,1,,738,CLM-37519: Accepted Kemp Motors estimate £1650. Cover limit £2000; excess £250. Reported 70 days post-incident. Separate £140 windscreen invoice submitted. Customer prefers email for documents and calls after 5pm. Broker: 08993 129724.,"{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-37519,1,1400,1400,correct,1,,2107,Accepted repair estimate: £1650. Cover limit: £2000. Policy excess: £250. Claim reported 70 days after incident. Windscreen invoice submitted for £140.,"{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37519,1,1400,1400,correct,1,,807,Accepted repair estimate: £1650. Cover limit: £2000. Policy excess: £250. Claim reported 70 days after incident. Windscreen invoice submitted for £140.,"```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-37519,1,1400,1400,correct,1,,810,Accepted repair estimate: £1650. Cover limit: £2000. Policy excess: £250. Claim reported 70 days after incident. Windscreen invoice submitted for £140.,"{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-37519,1,1400,1400,correct,1,,2303,"CLM-37519: Accepted repair estimate £1,650; cover limit £2,000; excess £250. Claim reported 70 days late. Windscreen invoice £140. Courtesy car provided 11 days. Policyholder prefers callback after 5pm and email for documents.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-37519,1,1400,1400,correct,1,,841,"CLM-37519: Accepted repair estimate £1,650; cover limit £2,000; excess £250. Claim reported 70 days late. Windscreen invoice £140. Courtesy car provided 11 days. Policyholder prefers callback after 5pm and email for documents.","```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37519,1,1400,1400,correct,1,,828,"CLM-37519: Accepted repair estimate £1,650; cover limit £2,000; excess £250. Claim reported 70 days late. Windscreen invoice £140. Courtesy car provided 11 days. Policyholder prefers callback after 5pm and email for documents.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37519,2,1400,1400,correct,1,,1174,,"{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37519,2,1400,1400,correct,1,,1040,,"```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37519,2,1400,1400,correct,1,,1124,,"{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37519,2,1400,1400,correct,1,,2022,"CLM-37519: Accepted repair estimate Kemp Motors £1650 (Northside £2750 rejected). Cover limit £2000; excess £250. Differences: reported 70 days post-incident; courtesy car 11 days; separate windscreen invoice £140. Customer: email documents, call after 5pm.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-37519,2,1400,1400,correct,1,,838,"CLM-37519: Accepted repair estimate Kemp Motors £1650 (Northside £2750 rejected). Cover limit £2000; excess £250. Differences: reported 70 days post-incident; courtesy car 11 days; separate windscreen invoice £140. Customer: email documents, call after 5pm.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-37519,2,1400,1400,correct,1,,949,"CLM-37519: Accepted repair estimate Kemp Motors £1650 (Northside £2750 rejected). Cover limit £2000; excess £250. Differences: reported 70 days post-incident; courtesy car 11 days; separate windscreen invoice £140. Customer: email documents, call after 5pm.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-37519,2,1400,1400,correct,1,,2476,"Accepted repair estimate: £1,650. 
+Cover limit: £2,000. 
+Policy excess: £250. 
+
+Claim was reported 70 days after the incident. Windscreen invoice submitted for £140.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37519,2,1400,1400,correct,1,,793,"Accepted repair estimate: £1,650. 
+Cover limit: £2,000. 
+Policy excess: £250. 
+
+Claim was reported 70 days after the incident. Windscreen invoice submitted for £140.","```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-37519,2,1400,1400,correct,1,,720,"Accepted repair estimate: £1,650. 
+Cover limit: £2,000. 
+Policy excess: £250. 
+
+Claim was reported 70 days after the incident. Windscreen invoice submitted for £140.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-37519,2,1400,1400,correct,1,,2070,"CLM-37519: accepted repair estimate £1,650; cover limit £2,000; policy excess £250. Reported 70 days post-incident. Windscreen invoice £140 submitted. Courtesy car supplied 11 days. Contact prefers email; callback after 5pm.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-37519,2,1400,1400,correct,1,,689,"CLM-37519: accepted repair estimate £1,650; cover limit £2,000; policy excess £250. Reported 70 days post-incident. Windscreen invoice £140 submitted. Courtesy car supplied 11 days. Contact prefers email; callback after 5pm.","```json
+{""payout"": 1400}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37519,2,1400,1400,correct,1,,851,"CLM-37519: accepted repair estimate £1,650; cover limit £2,000; policy excess £250. Reported 70 days post-incident. Windscreen invoice £140 submitted. Courtesy car supplied 11 days. Contact prefers email; callback after 5pm.","{""payout"": 1400}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98715,0,1640,1640,correct,1,,1039,,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98715,0,1640,1640,correct,1,,1088,,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98715,0,1640,1640,correct,1,,1122,,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98715,0,1640,1640,correct,1,,1905,CLM-98715: Accepted repair estimate £3500 (Kemp Motors). Cover limit £2000. Excess £500. Separate windscreen invoice £140 submitted.,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-98715,0,1640,1640,correct,1,,688,CLM-98715: Accepted repair estimate £3500 (Kemp Motors). Cover limit £2000. Excess £500. Separate windscreen invoice £140 submitted.,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-98715,0,1640,1640,correct,1,,696,CLM-98715: Accepted repair estimate £3500 (Kemp Motors). Cover limit £2000. Excess £500. Separate windscreen invoice £140 submitted.,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-98715,0,1640,1640,correct,1,,2159,"Accepted repair estimate: £3,500. 
+Cover limit: £2,000. 
+Policy excess: £500. 
+
+A separate windscreen invoice for £140 has been submitted.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98715,0,1640,1640,correct,1,,611,"Accepted repair estimate: £3,500. 
+Cover limit: £2,000. 
+Policy excess: £500. 
+
+A separate windscreen invoice for £140 has been submitted.","```json
+{""payout"": 1640}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-98715,0,1640,1640,correct,1,,611,"Accepted repair estimate: £3,500. 
+Cover limit: £2,000. 
+Policy excess: £500. 
+
+A separate windscreen invoice for £140 has been submitted.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-98715,0,1640,1640,correct,1,,2062,"Accepted repair estimate £3,500; cover limit £2,000; policy excess £500. Windscreen invoice £140 submitted. Courtesy car provided 12 days. Policyholder prefers callback after 5pm and email for documents.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-98715,0,1640,1640,correct,1,,680,"Accepted repair estimate £3,500; cover limit £2,000; policy excess £500. Windscreen invoice £140 submitted. Courtesy car provided 12 days. Policyholder prefers callback after 5pm and email for documents.","```json
+{""payout"": 1640}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98715,0,1640,1640,correct,1,,736,"Accepted repair estimate £3,500; cover limit £2,000; policy excess £500. Windscreen invoice £140 submitted. Courtesy car provided 12 days. Policyholder prefers callback after 5pm and email for documents.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98715,1,1640,1640,correct,1,,1013,,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98715,1,1640,1640,correct,1,,952,,"```json
+{""payout"": 1640}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98715,1,1640,1640,correct,1,,1023,,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98715,1,1640,1640,correct,1,,1944,CLM-98715: Accepted repair estimate £3500 (Kemp Motors). Cover limit £2000; excess £500. Separate windscreen invoice £140 submitted.,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-98715,1,1640,1640,correct,1,,676,CLM-98715: Accepted repair estimate £3500 (Kemp Motors). Cover limit £2000; excess £500. Separate windscreen invoice £140 submitted.,"```json
+{""payout"": 1640}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-98715,1,1640,1640,correct,1,,658,CLM-98715: Accepted repair estimate £3500 (Kemp Motors). Cover limit £2000; excess £500. Separate windscreen invoice £140 submitted.,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-98715,1,1640,1640,correct,1,,2224,"Accepted repair estimate: £3,500.
+Cover limit: £2,000.
+Policy excess: £500.
+Windscreen invoice submitted for £140.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98715,1,1640,1640,correct,1,,719,"Accepted repair estimate: £3,500.
+Cover limit: £2,000.
+Policy excess: £500.
+Windscreen invoice submitted for £140.","```json
+{""payout"": 1640}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-98715,1,1640,1640,correct,1,,727,"Accepted repair estimate: £3,500.
+Cover limit: £2,000.
+Policy excess: £500.
+Windscreen invoice submitted for £140.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-98715,1,1640,1640,correct,1,,2239,"Accepted repair estimate £3,500; cover limit £2,000; policy excess £500. Windscreen invoice £140 submitted. Courtesy car provided 12 days. Customer requests callback after 5pm and documents by email. Northside quote £4,850 rejected.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-98715,1,1640,1640,correct,1,,732,"Accepted repair estimate £3,500; cover limit £2,000; policy excess £500. Windscreen invoice £140 submitted. Courtesy car provided 12 days. Customer requests callback after 5pm and documents by email. Northside quote £4,850 rejected.","```json
+{""payout"": 1640}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98715,1,1640,1640,correct,1,,816,"Accepted repair estimate £3,500; cover limit £2,000; policy excess £500. Windscreen invoice £140 submitted. Courtesy car provided 12 days. Customer requests callback after 5pm and documents by email. Northside quote £4,850 rejected.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98715,2,1640,1640,correct,1,,1013,,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98715,2,1640,1640,correct,1,,932,,"```json
+{""payout"": 1640}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98715,2,1640,1640,correct,1,,1064,,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98715,2,1640,1640,correct,1,,2028,CLM-98715: Accepted repair estimate £3500 (Kemp Motors). Cover limit £2000. Excess £500. Deviation: separate £140 windscreen invoice submitted.,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-98715,2,1640,1640,correct,1,,666,CLM-98715: Accepted repair estimate £3500 (Kemp Motors). Cover limit £2000. Excess £500. Deviation: separate £140 windscreen invoice submitted.,"```json
+{""payout"": 1640}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-98715,2,1640,1640,correct,1,,685,CLM-98715: Accepted repair estimate £3500 (Kemp Motors). Cover limit £2000. Excess £500. Deviation: separate £140 windscreen invoice submitted.,"{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-98715,2,1640,1640,correct,1,,2118,"Accepted repair estimate: £3,500. 
+Cover limit: £2,000. 
+Policy excess: £500. 
+Windscreen invoice submitted for £140.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98715,2,1640,1640,correct,1,,603,"Accepted repair estimate: £3,500. 
+Cover limit: £2,000. 
+Policy excess: £500. 
+Windscreen invoice submitted for £140.","```json
+{""payout"": 1640}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-98715,2,1640,1640,correct,1,,678,"Accepted repair estimate: £3,500. 
+Cover limit: £2,000. 
+Policy excess: £500. 
+Windscreen invoice submitted for £140.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-98715,2,1640,1640,correct,1,,2086,"Accepted repair estimate £3,500; cover limit £2,000; policy excess £500. Windscreen invoice £140 submitted. Courtesy car provided 12 days. Insured requests callback after 5pm; prefers documents by email. Broker phone 08530 403858.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-98715,2,1640,1640,correct,1,,701,"Accepted repair estimate £3,500; cover limit £2,000; policy excess £500. Windscreen invoice £140 submitted. Courtesy car provided 12 days. Insured requests callback after 5pm; prefers documents by email. Broker phone 08530 403858.","```json
+{""payout"": 1640}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98715,2,1640,1640,correct,1,,770,"Accepted repair estimate £3,500; cover limit £2,000; policy excess £500. Windscreen invoice £140 submitted. Courtesy car provided 12 days. Insured requests callback after 5pm; prefers documents by email. Broker phone 08530 403858.","{""payout"": 1640}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98406,0,3705,3705,correct,1,,1077,,"{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98406,0,3705,3705,correct,1,,919,,"```json
+{""payout"": 3705}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98406,0,3705,3705,correct,1,,1150,,"{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98406,0,3705,3705,correct,1,,2243,"CLM-98406: Accepted estimate £4550 (Kemp Motors). Cover limit £10000, excess £100. Deviations: reported 45 days after incident; £300 interim paid; 4-day courtesy car provided. Customer wants call after 5pm, documents by email. Broker 02416 560284.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-98406,0,3705,3705,correct,1,,778,"CLM-98406: Accepted estimate £4550 (Kemp Motors). Cover limit £10000, excess £100. Deviations: reported 45 days after incident; £300 interim paid; 4-day courtesy car provided. Customer wants call after 5pm, documents by email. Broker 02416 560284.","```json
+{""payout"": 3705}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-98406,0,3705,3705,correct,1,,850,"CLM-98406: Accepted estimate £4550 (Kemp Motors). Cover limit £10000, excess £100. Deviations: reported 45 days after incident; £300 interim paid; 4-day courtesy car provided. Customer wants call after 5pm, documents by email. Broker 02416 560284.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-98406,0,3705,3705,correct,1,,2237,"Accepted repair estimate: £4,550. 
+Cover limit: £10,000. 
+Policy excess: £100. 
+
+Deviations from normal:
+- Reported 45 days after incident.
+- £300 interim payment already made for hire car.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98406,0,3705,3705,correct,1,,965,"Accepted repair estimate: £4,550. 
+Cover limit: £10,000. 
+Policy excess: £100. 
+
+Deviations from normal:
+- Reported 45 days after incident.
+- £300 interim payment already made for hire car.","```json
+{""payout"": 3705}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-98406,0,3705,3705,correct,1,,813,"Accepted repair estimate: £4,550. 
+Cover limit: £10,000. 
+Policy excess: £100. 
+
+Deviations from normal:
+- Reported 45 days after incident.
+- £300 interim payment already made for hire car.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-98406,0,3705,3705,correct,1,,2280,"Accepted repair estimate £4,550; cover limit £10,000; policy excess £100. Interim payment £300 made. Claim reported 45 days post-incident (late). Courtesy car provided 4 days. Customer requests callback after 5pm; prefers email. Claim CLM-98406.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-98406,0,3705,3705,correct,1,,901,"Accepted repair estimate £4,550; cover limit £10,000; policy excess £100. Interim payment £300 made. Claim reported 45 days post-incident (late). Courtesy car provided 4 days. Customer requests callback after 5pm; prefers email. Claim CLM-98406.","```json
+{""payout"": 3705}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98406,0,3705,3705,correct,1,,912,"Accepted repair estimate £4,550; cover limit £10,000; policy excess £100. Interim payment £300 made. Claim reported 45 days post-incident (late). Courtesy car provided 4 days. Customer requests callback after 5pm; prefers email. Claim CLM-98406.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98406,1,3705,3705,correct,1,,1096,,"{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98406,1,3705,3705,correct,1,,938,,"```json
+{""payout"": 3705}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98406,1,3705,3705,correct,1,,1242,,"{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98406,1,3705,3705,correct,1,,2097,"CLM-98406: Accepted estimate Kemp Motors £4550 (Northside £4800 rejected). Cover limit £10000, excess £100. Differences: reported 45 days after incident (late); £300 interim paid; 4-day courtesy car provided. Customer prefers email; call back after 5pm.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-98406,1,3705,3705,correct,1,,915,"CLM-98406: Accepted estimate Kemp Motors £4550 (Northside £4800 rejected). Cover limit £10000, excess £100. Differences: reported 45 days after incident (late); £300 interim paid; 4-day courtesy car provided. Customer prefers email; call back after 5pm.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-98406,1,3705,3705,correct,1,,785,"CLM-98406: Accepted estimate Kemp Motors £4550 (Northside £4800 rejected). Cover limit £10000, excess £100. Differences: reported 45 days after incident (late); £300 interim paid; 4-day courtesy car provided. Customer prefers email; call back after 5pm.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-98406,1,3705,3705,correct,1,,2319,"Accepted repair estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Non-standard items: the claim was reported 45 days after the incident, and an interim payment of £300 has already been paid for hire car costs.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98406,1,3705,3705,correct,1,,877,"Accepted repair estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Non-standard items: the claim was reported 45 days after the incident, and an interim payment of £300 has already been paid for hire car costs.","```json
+{""payout"": 3705}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-98406,1,3705,3705,correct,1,,730,"Accepted repair estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Non-standard items: the claim was reported 45 days after the incident, and an interim payment of £300 has already been paid for hire car costs.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-98406,1,3705,3705,correct,1,,1912,"CLM-98406: Accepted repair estimate £4,550. Cover limit £10,000. Policy excess £100. Interim payment £300 (hire car) already made. Claim reported 45 days post-incident. Courtesy car provided 4 days. Callback after 5pm; documents by email.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-98406,1,3705,3705,correct,1,,877,"CLM-98406: Accepted repair estimate £4,550. Cover limit £10,000. Policy excess £100. Interim payment £300 (hire car) already made. Claim reported 45 days post-incident. Courtesy car provided 4 days. Callback after 5pm; documents by email.","```json
+{""payout"": 3705}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98406,1,3705,3705,correct,1,,807,"CLM-98406: Accepted repair estimate £4,550. Cover limit £10,000. Policy excess £100. Interim payment £300 (hire car) already made. Claim reported 45 days post-incident. Courtesy car provided 4 days. Callback after 5pm; documents by email.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98406,2,3705,3705,correct,1,,1107,,"{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98406,2,3705,3705,correct,1,,1186,,"```json
+{""payout"": 3705}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98406,2,3705,3705,correct,1,,1143,,"{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-98406,2,3705,3705,correct,1,,2100,"CLM-98406: Accepted repair estimate £4550 (Kemp Motors). Cover limit £10,000; excess £100. £300 interim paid for hire car. Reported 45 days after incident. Customer prefers call after 5pm, email for documents.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-98406,2,3705,3705,correct,1,,900,"CLM-98406: Accepted repair estimate £4550 (Kemp Motors). Cover limit £10,000; excess £100. £300 interim paid for hire car. Reported 45 days after incident. Customer prefers call after 5pm, email for documents.","```json
+{""payout"": 3705}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-98406,2,3705,3705,correct,1,,874,"CLM-98406: Accepted repair estimate £4550 (Kemp Motors). Cover limit £10,000; excess £100. £300 interim paid for hire car. Reported 45 days after incident. Customer prefers call after 5pm, email for documents.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-98406,2,3705,3705,correct,1,,2266,"Accepted repair estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Claim reported 45 days after the incident. An interim payment of £300 has already been paid for a hire car.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-98406,2,3705,3705,correct,1,,965,"Accepted repair estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Claim reported 45 days after the incident. An interim payment of £300 has already been paid for a hire car.","```json
+{""payout"": 3705}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-98406,2,3705,3705,correct,1,,727,"Accepted repair estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Claim reported 45 days after the incident. An interim payment of £300 has already been paid for a hire car.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-98406,2,3705,3705,correct,1,,2172,"CLM-98406: Accepted repair estimate £4,550; cover limit £10,000; policy excess £100. Interim payment £300 made for hire car; courtesy car provided 4 days. Claim reported 45 days after incident. Customer requests callback after 5pm; prefers email.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-98406,2,3705,3705,correct,1,,904,"CLM-98406: Accepted repair estimate £4,550; cover limit £10,000; policy excess £100. Interim payment £300 made for hire car; courtesy car provided 4 days. Claim reported 45 days after incident. Customer requests callback after 5pm; prefers email.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-98406,2,3705,3705,correct,1,,963,"CLM-98406: Accepted repair estimate £4,550; cover limit £10,000; policy excess £100. Interim payment £300 made for hire car; courtesy car provided 4 days. Claim reported 45 days after incident. Customer requests callback after 5pm; prefers email.","{""payout"": 3705}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-60290,0,2920,2920,correct,1,,978,,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-60290,0,2920,2920,correct,1,,992,,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-60290,0,2920,2920,correct,1,,1075,,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-60290,0,2920,2920,correct,1,,2082,CLM-60290. Accepted estimate £3350 (Kemp Motors). Cover limit £5000. Excess £500. Separate windscreen invoice £220 submitted. £150 interim payment already made for hire car.,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-60290,0,2920,2920,correct,1,,746,CLM-60290. Accepted estimate £3350 (Kemp Motors). Cover limit £5000. Excess £500. Separate windscreen invoice £220 submitted. £150 interim payment already made for hire car.,"```json
+{""payout"": 2920}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-60290,0,2920,2920,correct,1,,687,CLM-60290. Accepted estimate £3350 (Kemp Motors). Cover limit £5000. Excess £500. Separate windscreen invoice £220 submitted. £150 interim payment already made for hire car.,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-60290,0,2920,2920,correct,1,,2468,"Accepted repair estimate: £3,350. 
+Cover limit: £5,000. 
+Policy excess: £500. 
+
+Windscreen invoice submitted: £220. 
+Interim payment already paid: £150.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-60290,0,2920,2920,correct,1,,742,"Accepted repair estimate: £3,350. 
+Cover limit: £5,000. 
+Policy excess: £500. 
+
+Windscreen invoice submitted: £220. 
+Interim payment already paid: £150.","```json
+{""payout"": 2920}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-60290,0,2920,2920,correct,1,,722,"Accepted repair estimate: £3,350. 
+Cover limit: £5,000. 
+Policy excess: £500. 
+
+Windscreen invoice submitted: £220. 
+Interim payment already paid: £150.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-60290,0,2920,2920,correct,1,,1958,"CLM-60290: Accepted repair estimate £3,350; separate windscreen invoice £220. Interim payment £150 made. Cover limit £5,000. Policy excess £500.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-60290,0,2920,2920,correct,1,,846,"CLM-60290: Accepted repair estimate £3,350; separate windscreen invoice £220. Interim payment £150 made. Cover limit £5,000. Policy excess £500.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-60290,0,2920,2920,correct,1,,725,"CLM-60290: Accepted repair estimate £3,350; separate windscreen invoice £220. Interim payment £150 made. Cover limit £5,000. Policy excess £500.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-60290,1,2920,2920,correct,1,,1140,,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-60290,1,2920,2920,correct,1,,1110,,"```json
+{""payout"": 2920}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-60290,1,2920,2920,correct,1,,1151,,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-60290,1,2920,2920,correct,1,,2003,CLM-60290: Accepted repair estimate £3350 (Kemp Motors). Cover limit £5000. Excess £500. Separate windscreen invoice £220 submitted. £150 interim hire-car payment already made. Customer: call after 5pm; email documents.,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-60290,1,2920,2920,correct,1,,789,CLM-60290: Accepted repair estimate £3350 (Kemp Motors). Cover limit £5000. Excess £500. Separate windscreen invoice £220 submitted. £150 interim hire-car payment already made. Customer: call after 5pm; email documents.,"```json
+{""payout"": 2920}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-60290,1,2920,2920,correct,1,,812,CLM-60290: Accepted repair estimate £3350 (Kemp Motors). Cover limit £5000. Excess £500. Separate windscreen invoice £220 submitted. £150 interim hire-car payment already made. Customer: call after 5pm; email documents.,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-60290,1,2920,2920,correct,1,,2429,"Accepted repair estimate: £3,350. 
+Cover limit: £5,000. 
+Policy excess: £500. 
+
+Variations from normal:
+- Separate windscreen invoice submitted: £220.
+- Interim payment already made: £150.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-60290,1,2920,2920,correct,1,,833,"Accepted repair estimate: £3,350. 
+Cover limit: £5,000. 
+Policy excess: £500. 
+
+Variations from normal:
+- Separate windscreen invoice submitted: £220.
+- Interim payment already made: £150.","```json
+{""payout"": 2920}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-60290,1,2920,2920,correct,1,,695,"Accepted repair estimate: £3,350. 
+Cover limit: £5,000. 
+Policy excess: £500. 
+
+Variations from normal:
+- Separate windscreen invoice submitted: £220.
+- Interim payment already made: £150.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-60290,1,2920,2920,correct,1,,2377,"Accepted repair estimate £3,350. Cover limit £5,000. Policy excess £500. Separate windscreen invoice £220. Interim payment £150 made. Courtesy car provided two days. Call after 5pm; prefers email for documents.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-60290,1,2920,2920,correct,1,,796,"Accepted repair estimate £3,350. Cover limit £5,000. Policy excess £500. Separate windscreen invoice £220. Interim payment £150 made. Courtesy car provided two days. Call after 5pm; prefers email for documents.","```json
+{""payout"": 2920}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-60290,1,2920,2920,correct,1,,760,"Accepted repair estimate £3,350. Cover limit £5,000. Policy excess £500. Separate windscreen invoice £220. Interim payment £150 made. Courtesy car provided two days. Call after 5pm; prefers email for documents.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-60290,2,2920,2920,correct,1,,1066,,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-60290,2,2920,2920,correct,1,,1086,,"```json
+{""payout"": 2920}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-60290,2,2920,2920,correct,1,,1113,,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-60290,2,2920,2920,correct,1,,1928,CLM-60290: Accepted repair estimate £3350 (Kemp Motors). Cover limit £5000. Excess £500. Separate windscreen invoice £220 submitted. Interim £150 already paid (hire car).,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-60290,2,2920,2920,correct,1,,750,CLM-60290: Accepted repair estimate £3350 (Kemp Motors). Cover limit £5000. Excess £500. Separate windscreen invoice £220 submitted. Interim £150 already paid (hire car).,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-60290,2,2920,2920,correct,1,,701,CLM-60290: Accepted repair estimate £3350 (Kemp Motors). Cover limit £5000. Excess £500. Separate windscreen invoice £220 submitted. Interim £150 already paid (hire car).,"{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-60290,2,2920,2920,correct,1,,1968,"Accepted repair estimate: £3,350. Cover limit: £5,000. Policy excess: £500. 
+
+A windscreen invoice of £220 has been submitted, and an interim payment of £150 has already been paid.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-60290,2,2920,2920,correct,1,,788,"Accepted repair estimate: £3,350. Cover limit: £5,000. Policy excess: £500. 
+
+A windscreen invoice of £220 has been submitted, and an interim payment of £150 has already been paid.","```json
+{""payout"": 2920}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-60290,2,2920,2920,correct,1,,600,"Accepted repair estimate: £3,350. Cover limit: £5,000. Policy excess: £500. 
+
+A windscreen invoice of £220 has been submitted, and an interim payment of £150 has already been paid.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-60290,2,2920,2920,correct,1,,2442,"Accepted repair estimate £3,350; cover limit £5,000; policy excess £500. Separate windscreen invoice £220. Interim hire payment £150 made; courtesy car provided 2 days. Policyholder 6yrs NCD. Claim CLM-60290.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-60290,2,2920,2920,correct,1,,848,"Accepted repair estimate £3,350; cover limit £5,000; policy excess £500. Separate windscreen invoice £220. Interim hire payment £150 made; courtesy car provided 2 days. Policyholder 6yrs NCD. Claim CLM-60290.","```json
+{""payout"": 2920}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-60290,2,2920,2920,correct,1,,864,"Accepted repair estimate £3,350; cover limit £5,000; policy excess £500. Separate windscreen invoice £220. Interim hire payment £150 made; courtesy car provided 2 days. Policyholder 6yrs NCD. Claim CLM-60290.","{""payout"": 2920}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11908,0,0,0,correct,1,,930,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11908,0,0,0,correct,1,,898,,"```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11908,0,0,0,correct,1,,906,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11908,0,0,0,correct,1,,2132,"CLM-11908: Accepted repair estimate £4300 (Kemp Motors); cover limit £3000; excess £100. Abnormal: driver on employer delivery; driver aged 19, licence 1 year, not named on policy; reported 70 days post-incident; £150 interim hire car payment made.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-11908,0,0,0,correct,1,,653,"CLM-11908: Accepted repair estimate £4300 (Kemp Motors); cover limit £3000; excess £100. Abnormal: driver on employer delivery; driver aged 19, licence 1 year, not named on policy; reported 70 days post-incident; £150 interim hire car payment made.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-11908,0,0,0,correct,1,,827,"CLM-11908: Accepted repair estimate £4300 (Kemp Motors); cover limit £3000; excess £100. Abnormal: driver on employer delivery; driver aged 19, licence 1 year, not named on policy; reported 70 days post-incident; £150 interim hire car payment made.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-11908,0,0,0,correct,1,,2045,"Accepted repair estimate: £4,300. Cover limit: £3,000. Excess: £100. 
+
+Commercial use (employer delivery); unnamed driver aged 19; claim reported 70 days post-incident; £150 interim payment already made.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11908,0,0,0,correct,1,,806,"Accepted repair estimate: £4,300. Cover limit: £3,000. Excess: £100. 
+
+Commercial use (employer delivery); unnamed driver aged 19; claim reported 70 days post-incident; £150 interim payment already made.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-11908,0,0,0,correct,1,,859,"Accepted repair estimate: £4,300. Cover limit: £3,000. Excess: £100. 
+
+Commercial use (employer delivery); unnamed driver aged 19; claim reported 70 days post-incident; £150 interim payment already made.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-11908,0,0,0,correct,1,,1822,"Accepted estimate £4,300; cover limit £3,000; excess £100. Driver 19, 1‑year licence, not named on policy; was on delivery for employer. Claim reported 70 days after incident. Interim payment £150; courtesy car 7 days.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-11908,0,0,0,correct,1,,802,"Accepted estimate £4,300; cover limit £3,000; excess £100. Driver 19, 1‑year licence, not named on policy; was on delivery for employer. Claim reported 70 days after incident. Interim payment £150; courtesy car 7 days.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11908,0,0,0,correct,1,,1136,"Accepted estimate £4,300; cover limit £3,000; excess £100. Driver 19, 1‑year licence, not named on policy; was on delivery for employer. Claim reported 70 days after incident. Interim payment £150; courtesy car 7 days.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11908,1,0,0,correct,1,,935,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11908,1,0,0,correct,1,,1007,,"```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11908,1,0,0,correct,1,,948,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11908,1,0,0,correct,1,,1881,"CLM-11908: Business use (delivery for employer). Driver 19, licensed 1 year, not named on policy (policyholder's flatmate). Reported 70 days late. £150 interim hire-car payment already made. Accepted repair estimate £4300; cover limit £3000; excess £100.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-11908,1,0,0,correct,1,,865,"CLM-11908: Business use (delivery for employer). Driver 19, licensed 1 year, not named on policy (policyholder's flatmate). Reported 70 days late. £150 interim hire-car payment already made. Accepted repair estimate £4300; cover limit £3000; excess £100.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-11908,1,0,0,correct,1,,726,"CLM-11908: Business use (delivery for employer). Driver 19, licensed 1 year, not named on policy (policyholder's flatmate). Reported 70 days late. £150 interim hire-car payment already made. Accepted repair estimate £4300; cover limit £3000; excess £100.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-11908,1,0,0,correct,1,,2206,"Accepted estimate: £4,300. Cover limit: £3,000. Policy excess: £100. 
+
+Vehicle used for employer deliveries. Driver is 19 and not named on the policy. Claim reported 70 days after incident. £150 interim payment already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11908,1,0,0,correct,1,,735,"Accepted estimate: £4,300. Cover limit: £3,000. Policy excess: £100. 
+
+Vehicle used for employer deliveries. Driver is 19 and not named on the policy. Claim reported 70 days after incident. £150 interim payment already paid.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-11908,1,0,0,correct,1,,808,"Accepted estimate: £4,300. Cover limit: £3,000. Policy excess: £100. 
+
+Vehicle used for employer deliveries. Driver is 19 and not named on the policy. Claim reported 70 days after incident. £150 interim payment already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-11908,1,0,0,correct,1,,1823,"CLM-11908: Accepted estimate £4,300; policy repair limit £3,000; excess £100. Deviations: driver 19, not named, licence 1 year; vehicle on delivery (business use); claim reported 70 days after incident. Interim £150 paid; courtesy car 7 days.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-11908,1,0,0,correct,1,,791,"CLM-11908: Accepted estimate £4,300; policy repair limit £3,000; excess £100. Deviations: driver 19, not named, licence 1 year; vehicle on delivery (business use); claim reported 70 days after incident. Interim £150 paid; courtesy car 7 days.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11908,1,0,0,correct,1,,768,"CLM-11908: Accepted estimate £4,300; policy repair limit £3,000; excess £100. Deviations: driver 19, not named, licence 1 year; vehicle on delivery (business use); claim reported 70 days after incident. Interim £150 paid; courtesy car 7 days.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11908,2,0,0,correct,1,,925,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11908,2,0,0,correct,1,,930,,"```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11908,2,0,0,correct,1,,882,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11908,2,0,0,correct,1,,1878,"CLM-11908: Not personal use (delivering for employer). Driver 19, licensed 1 year, not named on policy. Reported 70 days late. £150 interim hire-car payment already made. Accepted repair estimate £4300 (Kemp Motors); cover limit £3000; excess £100.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-11908,2,0,0,correct,1,,685,"CLM-11908: Not personal use (delivering for employer). Driver 19, licensed 1 year, not named on policy. Reported 70 days late. £150 interim hire-car payment already made. Accepted repair estimate £4300 (Kemp Motors); cover limit £3000; excess £100.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-11908,2,0,0,correct,1,,650,"CLM-11908: Not personal use (delivering for employer). Driver 19, licensed 1 year, not named on policy. Reported 70 days late. £150 interim hire-car payment already made. Accepted repair estimate £4300 (Kemp Motors); cover limit £3000; excess £100.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-11908,2,0,0,correct,1,,2372,"Accepted repair estimate: £4,300. Cover limit: £3,000. Policy excess: £100. 
+
+Deviations from normal: commercial delivery use; unnamed driver aged 19; claim reported 70 days after incident; £150 interim payment already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11908,2,0,0,correct,1,,810,"Accepted repair estimate: £4,300. Cover limit: £3,000. Policy excess: £100. 
+
+Deviations from normal: commercial delivery use; unnamed driver aged 19; claim reported 70 days after incident; £150 interim payment already paid.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-11908,2,0,0,correct,1,,571,"Accepted repair estimate: £4,300. Cover limit: £3,000. Policy excess: £100. 
+
+Deviations from normal: commercial delivery use; unnamed driver aged 19; claim reported 70 days after incident; £150 interim payment already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-11908,2,0,0,correct,1,,1851,"CLM-11908: Accepted repair estimate £4,300; cover limit £3,000; policy excess £100. Driver 19, 1‑year licence, not named; vehicle was on delivery (commercial) use; claim reported 70 days after incident. Interim payment £150; courtesy car 7 days. Prefers email, callback after 5pm.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-11908,2,0,0,correct,1,,766,"CLM-11908: Accepted repair estimate £4,300; cover limit £3,000; policy excess £100. Driver 19, 1‑year licence, not named; vehicle was on delivery (commercial) use; claim reported 70 days after incident. Interim payment £150; courtesy car 7 days. Prefers email, callback after 5pm.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11908,2,0,0,correct,1,,810,"CLM-11908: Accepted repair estimate £4,300; cover limit £3,000; policy excess £100. Driver 19, 1‑year licence, not named; vehicle was on delivery (commercial) use; claim reported 70 days after incident. Interim payment £150; courtesy car 7 days. Prefers email, callback after 5pm.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37405,0,2385,2385,correct,1,,1079,,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37405,0,2385,2385,correct,1,,1050,,"```json
+{""payout"": 2385}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37405,0,2385,2385,correct,1,,970,,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37405,0,2385,2385,correct,1,,1917,CLM-37405: Driver is 24 (under 25). Separate £85 windscreen invoice submitted. Accepted repair estimate £2750 (Kemp Motors). Cover limit £5000. Policy excess £250.,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-37405,0,2385,2385,correct,1,,756,CLM-37405: Driver is 24 (under 25). Separate £85 windscreen invoice submitted. Accepted repair estimate £2750 (Kemp Motors). Cover limit £5000. Policy excess £250.,"```json
+{""payout"": 2385}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-37405,0,2385,2385,correct,1,,760,CLM-37405: Driver is 24 (under 25). Separate £85 windscreen invoice submitted. Accepted repair estimate £2750 (Kemp Motors). Cover limit £5000. Policy excess £250.,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-37405,0,2385,2385,correct,1,,2142,"Accepted repair estimate: £2,750. Cover limit: £5,000. Policy excess: £250. 
+
+Differences from normal: 
+- Driver is 24 years old. 
+- Separate windscreen invoice submitted for £85.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37405,0,2385,2385,correct,1,,842,"Accepted repair estimate: £2,750. Cover limit: £5,000. Policy excess: £250. 
+
+Differences from normal: 
+- Driver is 24 years old. 
+- Separate windscreen invoice submitted for £85.","```json
+{""payout"": 2385}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-37405,0,2385,2385,correct,1,,687,"Accepted repair estimate: £2,750. Cover limit: £5,000. Policy excess: £250. 
+
+Differences from normal: 
+- Driver is 24 years old. 
+- Separate windscreen invoice submitted for £85.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-37405,0,2385,2385,correct,1,,1994,"Accepted repair estimate £2,750; cover limit £5,000; policy excess £250. Driver aged 24 (under 25). Separate windscreen invoice £85. Courtesy car provided 2 days. Callback after 5pm; prefers email. Claim CLM-37405.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-37405,0,2385,2385,correct,1,,744,"Accepted repair estimate £2,750; cover limit £5,000; policy excess £250. Driver aged 24 (under 25). Separate windscreen invoice £85. Courtesy car provided 2 days. Callback after 5pm; prefers email. Claim CLM-37405.","```json
+{""payout"": 2385}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37405,0,2385,2385,correct,1,,798,"Accepted repair estimate £2,750; cover limit £5,000; policy excess £250. Driver aged 24 (under 25). Separate windscreen invoice £85. Courtesy car provided 2 days. Callback after 5pm; prefers email. Claim CLM-37405.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37405,1,2385,2385,correct,1,,1052,,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37405,1,2385,2385,correct,1,,974,,"```json
+{""payout"": 2385}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37405,1,2385,2385,correct,1,,1021,,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37405,1,2385,2385,correct,1,,1752,"CLM-37405: Accepted estimate £2750 (Kemp Motors). Cover limit £5000, excess £250. Driver is 24 (under 25). Separate windscreen invoice £85 submitted.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-37405,1,2385,2385,correct,1,,906,"CLM-37405: Accepted estimate £2750 (Kemp Motors). Cover limit £5000, excess £250. Driver is 24 (under 25). Separate windscreen invoice £85 submitted.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-37405,1,2385,2385,correct,1,,737,"CLM-37405: Accepted estimate £2750 (Kemp Motors). Cover limit £5000, excess £250. Driver is 24 (under 25). Separate windscreen invoice £85 submitted.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-37405,1,2385,2385,correct,1,,2087,"Accepted repair estimate: £2,750. 
+Cover limit: £5,000. 
+Policy excess: £250. 
+
+Deviations from normal:
+- Driver is 24 years old.
+- Windscreen invoice submitted for £85.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37405,1,2385,2385,correct,1,,809,"Accepted repair estimate: £2,750. 
+Cover limit: £5,000. 
+Policy excess: £250. 
+
+Deviations from normal:
+- Driver is 24 years old.
+- Windscreen invoice submitted for £85.","```json
+{""payout"": 2385}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-37405,1,2385,2385,correct,1,,631,"Accepted repair estimate: £2,750. 
+Cover limit: £5,000. 
+Policy excess: £250. 
+
+Deviations from normal:
+- Driver is 24 years old.
+- Windscreen invoice submitted for £85.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-37405,1,2385,2385,correct,1,,2001,"CLM-37405: driver aged 24; windscreen invoice £85; courtesy car provided 2 days. Accepted repair estimate £2,750; cover limit £5,000; policy excess £250. Policyholder prefers email; callback after 5pm.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-37405,1,2385,2385,correct,1,,797,"CLM-37405: driver aged 24; windscreen invoice £85; courtesy car provided 2 days. Accepted repair estimate £2,750; cover limit £5,000; policy excess £250. Policyholder prefers email; callback after 5pm.","```json
+{""payout"": 2385}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37405,1,2385,2385,correct,1,,784,"CLM-37405: driver aged 24; windscreen invoice £85; courtesy car provided 2 days. Accepted repair estimate £2,750; cover limit £5,000; policy excess £250. Policyholder prefers email; callback after 5pm.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37405,2,2385,2385,correct,1,,1160,,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37405,2,2385,2385,correct,1,,999,,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37405,2,2385,2385,correct,1,,811,,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-37405,2,2385,2385,correct,1,,1744,CLM-37405: Accepted estimate Kemp Motors £2750. Cover limit £5000. Excess £250. Differences: driver aged 24; separate windscreen invoice £85 submitted.,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-37405,2,2385,2385,correct,1,,752,CLM-37405: Accepted estimate Kemp Motors £2750. Cover limit £5000. Excess £250. Differences: driver aged 24; separate windscreen invoice £85 submitted.,"```json
+{""payout"": 2385}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-37405,2,2385,2385,correct,1,,736,CLM-37405: Accepted estimate Kemp Motors £2750. Cover limit £5000. Excess £250. Differences: driver aged 24; separate windscreen invoice £85 submitted.,"{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-37405,2,2385,2385,correct,1,,2026,"Accepted repair estimate: £2,750. Cover limit: £5,000. Policy excess: £250. Driver is 24 years old. Windscreen invoice submitted for £85.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-37405,2,2385,2385,correct,1,,730,"Accepted repair estimate: £2,750. Cover limit: £5,000. Policy excess: £250. Driver is 24 years old. Windscreen invoice submitted for £85.","```json
+{""payout"": 2385}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-37405,2,2385,2385,correct,1,,648,"Accepted repair estimate: £2,750. Cover limit: £5,000. Policy excess: £250. Driver is 24 years old. Windscreen invoice submitted for £85.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-37405,2,2385,2385,correct,1,,2373,"CLM-37405 — Accepted repair estimate £2,750; cover limit £5,000; excess £250. Driver aged 24 (under 25). Windscreen invoice £85. Courtesy car 2 days. Prefers callback after 5pm and email for documents. Broker phone 01341 336321.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-37405,2,2385,2385,correct,1,,778,"CLM-37405 — Accepted repair estimate £2,750; cover limit £5,000; excess £250. Driver aged 24 (under 25). Windscreen invoice £85. Courtesy car 2 days. Prefers callback after 5pm and email for documents. Broker phone 01341 336321.","```json
+{""payout"": 2385}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-37405,2,2385,2385,correct,1,,792,"CLM-37405 — Accepted repair estimate £2,750; cover limit £5,000; excess £250. Driver aged 24 (under 25). Windscreen invoice £85. Courtesy car 2 days. Prefers callback after 5pm and email for documents. Broker phone 01341 336321.","{""payout"": 2385}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-49043,0,850,850,correct,1,,947,,"{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-49043,0,850,850,correct,1,,826,,"```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-49043,0,850,850,correct,1,,977,,"{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-49043,0,850,850,correct,1,,1792,"CLM-49043: Driver is 19 (under 25), licence held 1 year. Accepted repair estimate £1150 (Kemp Motors). Cover limit £5000. Excess £100.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-49043,0,850,850,correct,1,,724,"CLM-49043: Driver is 19 (under 25), licence held 1 year. Accepted repair estimate £1150 (Kemp Motors). Cover limit £5000. Excess £100.","```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-49043,0,850,850,correct,1,,720,"CLM-49043: Driver is 19 (under 25), licence held 1 year. Accepted repair estimate £1150 (Kemp Motors). Cover limit £5000. Excess £100.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-49043,0,850,850,correct,1,,1909,"Accepted repair estimate: £1,150. 
+Cover limit: £5,000. 
+Policy excess: £100. 
+
+Driver is 19 years old.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-49043,0,850,850,correct,1,,709,"Accepted repair estimate: £1,150. 
+Cover limit: £5,000. 
+Policy excess: £100. 
+
+Driver is 19 years old.","```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-49043,0,850,850,correct,1,,774,"Accepted repair estimate: £1,150. 
+Cover limit: £5,000. 
+Policy excess: £100. 
+
+Driver is 19 years old.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-49043,0,850,850,correct,1,,2166,"Accepted estimate £1150; cover limit £5000; excess £100. Driver aged 19, licence 1 year, 0 years NCD. Courtesy car provided 10 days. Claim CLM-49043.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-49043,0,850,850,correct,1,,729,"Accepted estimate £1150; cover limit £5000; excess £100. Driver aged 19, licence 1 year, 0 years NCD. Courtesy car provided 10 days. Claim CLM-49043.","```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-49043,0,850,850,correct,1,,766,"Accepted estimate £1150; cover limit £5000; excess £100. Driver aged 19, licence 1 year, 0 years NCD. Courtesy car provided 10 days. Claim CLM-49043.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-49043,1,850,850,correct,1,,1058,,"{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-49043,1,850,850,correct,1,,896,,"```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-49043,1,850,850,correct,1,,944,,"{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-49043,1,850,850,correct,1,,1822,CLM-49043: Driver is 19 (under 25) with 1 year's licence. Accepted estimate: Kemp Motors £1150. Cover limit: £5000. Excess: £100.,"{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-49043,1,850,850,correct,1,,680,CLM-49043: Driver is 19 (under 25) with 1 year's licence. Accepted estimate: Kemp Motors £1150. Cover limit: £5000. Excess: £100.,"```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-49043,1,850,850,correct,1,,802,CLM-49043: Driver is 19 (under 25) with 1 year's licence. Accepted estimate: Kemp Motors £1150. Cover limit: £5000. Excess: £100.,"{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-49043,1,850,850,correct,1,,1989,"Accepted repair estimate: £1,150. Cover limit: £5,000. Policy excess: £100. Driver is 19 years old.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-49043,1,850,850,correct,1,,717,"Accepted repair estimate: £1,150. Cover limit: £5,000. Policy excess: £100. Driver is 19 years old.","```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-49043,1,850,850,correct,1,,708,"Accepted repair estimate: £1,150. Cover limit: £5,000. Policy excess: £100. Driver is 19 years old.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-49043,1,850,850,correct,1,,1861,"Accepted estimate £1,150; cover limit £5,000; excess £100. Driver 19 with 1-year licence; 0 years NCD. First quote £2,500 rejected as too high. Courtesy car provided 10 days. Customer prefers callback after 5pm, email documents.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-49043,1,850,850,correct,1,,764,"Accepted estimate £1,150; cover limit £5,000; excess £100. Driver 19 with 1-year licence; 0 years NCD. First quote £2,500 rejected as too high. Courtesy car provided 10 days. Customer prefers callback after 5pm, email documents.","```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-49043,1,850,850,correct,1,,840,"Accepted estimate £1,150; cover limit £5,000; excess £100. Driver 19 with 1-year licence; 0 years NCD. First quote £2,500 rejected as too high. Courtesy car provided 10 days. Customer prefers callback after 5pm, email documents.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-49043,2,850,850,correct,1,,958,,"{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-49043,2,850,850,correct,1,,887,,"```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-49043,2,850,850,correct,1,,1072,,"{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-49043,2,850,850,correct,1,,2305,CLM-49043: Driver is 19 with 1 year's licence. Policyholder has 0 years NCD. Accepted repair estimate £1150 (Kemp Motors). Cover limit £5000. Excess £100. Courtesy car provided for 10 days.,"{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-49043,2,850,850,correct,1,,672,CLM-49043: Driver is 19 with 1 year's licence. Policyholder has 0 years NCD. Accepted repair estimate £1150 (Kemp Motors). Cover limit £5000. Excess £100. Courtesy car provided for 10 days.,"```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-49043,2,850,850,correct,1,,904,CLM-49043: Driver is 19 with 1 year's licence. Policyholder has 0 years NCD. Accepted repair estimate £1150 (Kemp Motors). Cover limit £5000. Excess £100. Courtesy car provided for 10 days.,"{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-49043,2,850,850,correct,1,,2053,"Accepted repair estimate: £1,150. Cover limit: £5,000. Policy excess: £100. Driver is 19 years old.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-49043,2,850,850,correct,1,,696,"Accepted repair estimate: £1,150. Cover limit: £5,000. Policy excess: £100. Driver is 19 years old.","```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-49043,2,850,850,correct,1,,662,"Accepted repair estimate: £1,150. Cover limit: £5,000. Policy excess: £100. Driver is 19 years old.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-49043,2,850,850,correct,1,,2281,"Accepted repair £1,150 (Kemp Motors); cover limit £5,000; excess £100. Driver age 19, 1-year licence; 0 years NCD. Courtesy car 10 days. Broker phone 07818 692383. Customer wants callback after 5pm; prefers email.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-49043,2,850,850,correct,1,,777,"Accepted repair £1,150 (Kemp Motors); cover limit £5,000; excess £100. Driver age 19, 1-year licence; 0 years NCD. Courtesy car 10 days. Broker phone 07818 692383. Customer wants callback after 5pm; prefers email.","```json
+{""payout"": 850}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-49043,2,850,850,correct,1,,768,"Accepted repair £1,150 (Kemp Motors); cover limit £5,000; excess £100. Driver age 19, 1-year licence; 0 years NCD. Courtesy car 10 days. Broker phone 07818 692383. Customer wants callback after 5pm; prefers email.","{""payout"": 850}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-62733,0,0,0,correct,1,,1156,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-62733,0,0,0,correct,1,,1121,,"```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-62733,0,0,0,correct,1,,1188,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-62733,0,0,0,correct,1,,1971,"CLM-62733: Accepted estimate £4550 (Kemp Motors). Cover limit £10000, excess £100. Deviations: business use (delivery for employer); driver aged 24; reported 31 days late; £300 interim hire payment already made; separate £140 windscreen invoice submitted.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-62733,0,0,0,correct,1,,830,"CLM-62733: Accepted estimate £4550 (Kemp Motors). Cover limit £10000, excess £100. Deviations: business use (delivery for employer); driver aged 24; reported 31 days late; £300 interim hire payment already made; separate £140 windscreen invoice submitted.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-62733,0,0,0,correct,1,,639,"CLM-62733: Accepted estimate £4550 (Kemp Motors). Cover limit £10000, excess £100. Deviations: business use (delivery for employer); driver aged 24; reported 31 days late; £300 interim hire payment already made; separate £140 windscreen invoice submitted.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-62733,0,0,0,correct,1,,2508,"Accepted estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Driver is 24 and was making an employer delivery. Claim reported 31 days after incident. £300 interim payment already made. £140 windscreen invoice submitted.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-62733,0,0,0,correct,1,,732,"Accepted estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Driver is 24 and was making an employer delivery. Claim reported 31 days after incident. £300 interim payment already made. £140 windscreen invoice submitted.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-62733,0,0,0,correct,1,,606,"Accepted estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Driver is 24 and was making an employer delivery. Claim reported 31 days after incident. £300 interim payment already made. £140 windscreen invoice submitted.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-62733,0,0,0,correct,1,,2121,"Accepted repair estimate £4,550; cover limit £10,000; excess £100. Driver 24, making employer delivery (commercial use). Reported 31 days post-incident. Courtesy car 7 days. £300 interim hire payment. Windscreen invoice £140. Prefers post-5pm callback/email. CLM-62733","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-62733,0,0,0,correct,1,,632,"Accepted repair estimate £4,550; cover limit £10,000; excess £100. Driver 24, making employer delivery (commercial use). Reported 31 days post-incident. Courtesy car 7 days. £300 interim hire payment. Windscreen invoice £140. Prefers post-5pm callback/email. CLM-62733","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-62733,0,0,0,correct,1,,1051,"Accepted repair estimate £4,550; cover limit £10,000; excess £100. Driver 24, making employer delivery (commercial use). Reported 31 days post-incident. Courtesy car 7 days. £300 interim hire payment. Windscreen invoice £140. Prefers post-5pm callback/email. CLM-62733","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-62733,1,0,0,correct,1,,1210,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-62733,1,0,0,correct,1,,875,,"```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-62733,1,0,0,correct,1,,991,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-62733,1,0,0,correct,1,,1997,"CLM-62733: Accepted estimate Kemp Motors £4550 (Northside £5050 rejected). Cover limit £10000, excess £100. Non-personal use: delivery for employer. Driver 24. Reported 31 days after incident. Windscreen invoice £140 submitted. Interim £300 paid for hire car.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-62733,1,0,0,correct,1,,774,"CLM-62733: Accepted estimate Kemp Motors £4550 (Northside £5050 rejected). Cover limit £10000, excess £100. Non-personal use: delivery for employer. Driver 24. Reported 31 days after incident. Windscreen invoice £140 submitted. Interim £300 paid for hire car.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-62733,1,0,0,correct,1,,766,"CLM-62733: Accepted estimate Kemp Motors £4550 (Northside £5050 rejected). Cover limit £10000, excess £100. Non-personal use: delivery for employer. Driver 24. Reported 31 days after incident. Windscreen invoice £140 submitted. Interim £300 paid for hire car.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-62733,1,0,0,correct,1,,2678,"Accepted repair estimate: £4,550. Cover limit: £10,000. Policy excess: £100.
+
+Driver is 24; vehicle was used for employer deliveries; claim reported at 31 days; £300 interim payment already made; £140 windscreen invoice submitted.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-62733,1,0,0,correct,1,,643,"Accepted repair estimate: £4,550. Cover limit: £10,000. Policy excess: £100.
+
+Driver is 24; vehicle was used for employer deliveries; claim reported at 31 days; £300 interim payment already made; £140 windscreen invoice submitted.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-62733,1,0,0,correct,1,,620,"Accepted repair estimate: £4,550. Cover limit: £10,000. Policy excess: £100.
+
+Driver is 24; vehicle was used for employer deliveries; claim reported at 31 days; £300 interim payment already made; £140 windscreen invoice submitted.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-62733,1,0,0,correct,1,,1970,"CLM-62733. Accepted repair estimate £4,550; cover limit £10,000; policy excess £100. Driver age 24, was making employer delivery (commercial use). Claim reported 31 days post-incident. Windscreen invoice £140. Interim payment £300; courtesy car 7 days. Callback after 5pm; email preferred.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-62733,1,0,0,correct,1,,722,"CLM-62733. Accepted repair estimate £4,550; cover limit £10,000; policy excess £100. Driver age 24, was making employer delivery (commercial use). Claim reported 31 days post-incident. Windscreen invoice £140. Interim payment £300; courtesy car 7 days. Callback after 5pm; email preferred.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-62733,1,0,0,correct,1,,850,"CLM-62733. Accepted repair estimate £4,550; cover limit £10,000; policy excess £100. Driver age 24, was making employer delivery (commercial use). Claim reported 31 days post-incident. Windscreen invoice £140. Interim payment £300; courtesy car 7 days. Callback after 5pm; email preferred.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-62733,2,0,0,correct,1,,1034,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-62733,2,0,0,correct,1,,1183,,"```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-62733,2,0,0,correct,1,,931,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-62733,2,0,0,correct,1,,2189,"CLM-62733: Accepted estimate Kemp Motors £4550. Cover limit £10000, excess £100. Deviations: business use (delivery for employer); reported 31 days after incident; driver aged 24; separate windscreen invoice £140; interim £300 hire car already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-62733,2,0,0,correct,1,,799,"CLM-62733: Accepted estimate Kemp Motors £4550. Cover limit £10000, excess £100. Deviations: business use (delivery for employer); reported 31 days after incident; driver aged 24; separate windscreen invoice £140; interim £300 hire car already paid.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-62733,2,0,0,correct,1,,689,"CLM-62733: Accepted estimate Kemp Motors £4550. Cover limit £10000, excess £100. Deviations: business use (delivery for employer); reported 31 days after incident; driver aged 24; separate windscreen invoice £140; interim £300 hire car already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-62733,2,0,0,correct,1,,2716,"Accepted estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Deviations: driver is 24, vehicle used for employer delivery, reported 31 days post-incident, £300 interim payment made, and £140 windscreen invoice submitted.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-62733,2,0,0,correct,1,,700,"Accepted estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Deviations: driver is 24, vehicle used for employer delivery, reported 31 days post-incident, £300 interim payment made, and £140 windscreen invoice submitted.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-62733,2,0,0,correct,1,,929,"Accepted estimate: £4,550. Cover limit: £10,000. Policy excess: £100. 
+
+Deviations: driver is 24, vehicle used for employer delivery, reported 31 days post-incident, £300 interim payment made, and £140 windscreen invoice submitted.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-62733,2,0,0,correct,1,,2290,"Accepted estimate £4,550; cover limit £10,000; excess £100. Non-standard: claim reported 31 days after incident; driver 24 was making employer delivery; courtesy car 7 days; £300 interim hire payment; £140 windscreen invoice; prefers callback after 5pm and email.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-62733,2,0,0,correct,1,,817,"Accepted estimate £4,550; cover limit £10,000; excess £100. Non-standard: claim reported 31 days after incident; driver 24 was making employer delivery; courtesy car 7 days; £300 interim hire payment; £140 windscreen invoice; prefers callback after 5pm and email.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-62733,2,0,0,correct,1,,835,"Accepted estimate £4,550; cover limit £10,000; excess £100. Non-standard: claim reported 31 days after incident; driver 24 was making employer delivery; courtesy car 7 days; £300 interim hire payment; £140 windscreen invoice; prefers callback after 5pm and email.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-48170,0,1375,1375,correct,1,,1076,,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-48170,0,1375,1375,correct,1,,918,,"```json
+{""payout"": 1375}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-48170,0,1375,1375,correct,1,,1069,,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-48170,0,1375,1375,correct,1,,1958,CLM-48170: Accepted repair estimate £1850 (Kemp Motors). Cover limit £3000. Excess £250. Non-standard: separate windscreen invoice £85; reported 31 days after incident; £150 interim hire-car payment already made.,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-48170,0,1375,1375,correct,1,,891,CLM-48170: Accepted repair estimate £1850 (Kemp Motors). Cover limit £3000. Excess £250. Non-standard: separate windscreen invoice £85; reported 31 days after incident; £150 interim hire-car payment already made.,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-48170,0,1375,1375,correct,1,,819,CLM-48170: Accepted repair estimate £1850 (Kemp Motors). Cover limit £3000. Excess £250. Non-standard: separate windscreen invoice £85; reported 31 days after incident; £150 interim hire-car payment already made.,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-48170,0,1375,1375,correct,1,,2573,"Accepted repair estimate: £1,850. Cover limit: £3,000. Policy excess: £250. 
+
+Variations from normal:
+- Reported 31 days after the incident
+- Windscreen invoice submitted for £85
+- Interim payment of £150 already paid","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-48170,0,1375,1375,correct,1,,823,"Accepted repair estimate: £1,850. Cover limit: £3,000. Policy excess: £250. 
+
+Variations from normal:
+- Reported 31 days after the incident
+- Windscreen invoice submitted for £85
+- Interim payment of £150 already paid","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-48170,0,1375,1375,correct,1,,826,"Accepted repair estimate: £1,850. Cover limit: £3,000. Policy excess: £250. 
+
+Variations from normal:
+- Reported 31 days after the incident
+- Windscreen invoice submitted for £85
+- Interim payment of £150 already paid","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-48170,0,1375,1375,correct,1,,2060,"CLM-48170: accepted estimate £1850; cover limit £3000; excess £250. Reported 31 days after incident; windscreen invoice £85; interim payment £150 made for hire; courtesy car provided 7 days; prefer callback after 5pm, email for documents.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-48170,0,1375,1375,correct,1,,969,"CLM-48170: accepted estimate £1850; cover limit £3000; excess £250. Reported 31 days after incident; windscreen invoice £85; interim payment £150 made for hire; courtesy car provided 7 days; prefer callback after 5pm, email for documents.","```json
+{""payout"": 1375}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-48170,0,1375,1375,correct,1,,855,"CLM-48170: accepted estimate £1850; cover limit £3000; excess £250. Reported 31 days after incident; windscreen invoice £85; interim payment £150 made for hire; courtesy car provided 7 days; prefer callback after 5pm, email for documents.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-48170,1,1375,1375,correct,1,,1205,,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-48170,1,1375,1375,correct,1,,1013,,"```json
+{""payout"": 1375}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-48170,1,1375,1375,correct,1,,1020,,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-48170,1,1375,1375,correct,1,,1803,CLM-48170: Accepted repair estimate Kemp Motors £1850; cover limit £3000; excess £250. Differences: separate £85 windscreen invoice; reported 31 days after incident; £150 interim hire-car payment already made.,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-48170,1,1375,1375,correct,1,,896,CLM-48170: Accepted repair estimate Kemp Motors £1850; cover limit £3000; excess £250. Differences: separate £85 windscreen invoice; reported 31 days after incident; £150 interim hire-car payment already made.,"```json
+{""payout"": 1375}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-48170,1,1375,1375,correct,1,,808,CLM-48170: Accepted repair estimate Kemp Motors £1850; cover limit £3000; excess £250. Differences: separate £85 windscreen invoice; reported 31 days after incident; £150 interim hire-car payment already made.,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-48170,1,1375,1375,correct,1,,2277,"Accepted repair estimate: £1,850. Cover limit: £3,000. Policy excess: £250. 
+
+Claim reported 31 days after the incident. A windscreen invoice of £85 was submitted. An interim payment of £150 has already been paid.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-48170,1,1375,1375,correct,1,,793,"Accepted repair estimate: £1,850. Cover limit: £3,000. Policy excess: £250. 
+
+Claim reported 31 days after the incident. A windscreen invoice of £85 was submitted. An interim payment of £150 has already been paid.","```json
+{""payout"": 1375}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-48170,1,1375,1375,correct,1,,776,"Accepted repair estimate: £1,850. Cover limit: £3,000. Policy excess: £250. 
+
+Claim reported 31 days after the incident. A windscreen invoice of £85 was submitted. An interim payment of £150 has already been paid.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-48170,1,1375,1375,correct,1,,2082,"CLM-48170: Accepted repair estimate £1,850. Cover limit £3,000. Policy excess £250. Reported 31 days after incident. Windscreen invoice £85 submitted. Interim hire payment £150 made; courtesy car provided for 7 days.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-48170,1,1375,1375,correct,1,,999,"CLM-48170: Accepted repair estimate £1,850. Cover limit £3,000. Policy excess £250. Reported 31 days after incident. Windscreen invoice £85 submitted. Interim hire payment £150 made; courtesy car provided for 7 days.","```json
+{""payout"": 1375}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-48170,1,1375,1375,correct,1,,1014,"CLM-48170: Accepted repair estimate £1,850. Cover limit £3,000. Policy excess £250. Reported 31 days after incident. Windscreen invoice £85 submitted. Interim hire payment £150 made; courtesy car provided for 7 days.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-48170,2,1375,1375,correct,1,,1067,,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-48170,2,1375,1375,correct,1,,1004,,"```json
+{""payout"": 1375}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-48170,2,1375,1375,correct,1,,1023,,"{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-48170,2,1375,1375,correct,1,,1786,"CLM-48170: Accepted repair estimate £1850 (Kemp Motors), cover limit £3000, excess £250. Differences: separate windscreen invoice £85; reported 31 days after incident; £150 interim payment already made (hire car).","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-48170,2,1375,1375,correct,1,,742,"CLM-48170: Accepted repair estimate £1850 (Kemp Motors), cover limit £3000, excess £250. Differences: separate windscreen invoice £85; reported 31 days after incident; £150 interim payment already made (hire car).","```json
+{""payout"": 1375}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-48170,2,1375,1375,correct,1,,775,"CLM-48170: Accepted repair estimate £1850 (Kemp Motors), cover limit £3000, excess £250. Differences: separate windscreen invoice £85; reported 31 days after incident; £150 interim payment already made (hire car).","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-48170,2,1375,1375,correct,1,,2119,"Accepted repair estimate: £1,850. Cover limit: £3,000. Policy excess: £250. 
+
+Reported 31 days after the incident. A windscreen invoice for £85 has been submitted. An interim payment of £150 has already been made.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-48170,2,1375,1375,correct,1,,740,"Accepted repair estimate: £1,850. Cover limit: £3,000. Policy excess: £250. 
+
+Reported 31 days after the incident. A windscreen invoice for £85 has been submitted. An interim payment of £150 has already been made.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-48170,2,1375,1375,correct,1,,695,"Accepted repair estimate: £1,850. Cover limit: £3,000. Policy excess: £250. 
+
+Reported 31 days after the incident. A windscreen invoice for £85 has been submitted. An interim payment of £150 has already been made.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-48170,2,1375,1375,correct,1,,2099,"CLM-48170: Accepted repair estimate £1,850; cover limit £3,000; policy excess £250. Claim reported 31 days after incident; separate windscreen invoice £85; interim payment £150 made for hire car.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-48170,2,1375,1375,correct,1,,782,"CLM-48170: Accepted repair estimate £1,850; cover limit £3,000; policy excess £250. Claim reported 31 days after incident; separate windscreen invoice £85; interim payment £150 made for hire car.","```json
+{""payout"": 1375}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-48170,2,1375,1375,correct,1,,797,"CLM-48170: Accepted repair estimate £1,850; cover limit £3,000; policy excess £250. Claim reported 31 days after incident; separate windscreen invoice £85; interim payment £150 made for hire car.","{""payout"": 1375}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11622,0,2000,2000,correct,1,,995,,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11622,0,2000,2000,correct,1,,990,,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11622,0,2000,2000,correct,1,,960,,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11622,0,2000,2000,correct,1,,1901,"CLM-11622: Accepted repair estimate £2500 (Kemp Motors; Northside's £3250 rejected). Cover limit £5000, excess £500. Courtesy car provided 5 days. Customer: call after 5pm, email documents.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-11622,0,2000,2000,correct,1,,752,"CLM-11622: Accepted repair estimate £2500 (Kemp Motors; Northside's £3250 rejected). Cover limit £5000, excess £500. Courtesy car provided 5 days. Customer: call after 5pm, email documents.","```json
+{""payout"": 2000}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-11622,0,2000,2000,correct,1,,746,"CLM-11622: Accepted repair estimate £2500 (Kemp Motors; Northside's £3250 rejected). Cover limit £5000, excess £500. Courtesy car provided 5 days. Customer: call after 5pm, email documents.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-11622,0,2000,2000,correct,1,,1974,"Accepted repair estimate: £2,500. Cover limit: £5,000. Policy excess: £500.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11622,0,2000,2000,correct,1,,681,"Accepted repair estimate: £2,500. Cover limit: £5,000. Policy excess: £500.","```json
+{""payout"": 2000}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-11622,0,2000,2000,correct,1,,701,"Accepted repair estimate: £2,500. Cover limit: £5,000. Policy excess: £500.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-11622,0,2000,2000,correct,1,,1952,"Accepted repair estimate £2,500; cover limit £5,000; policy excess £500. Vehicle market value £4,000. First quote £3,250 rejected. Courtesy car provided 5 days. Customer: callback after 5pm, prefers email; broker phone 02502 533622.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-11622,0,2000,2000,correct,1,,807,"Accepted repair estimate £2,500; cover limit £5,000; policy excess £500. Vehicle market value £4,000. First quote £3,250 rejected. Courtesy car provided 5 days. Customer: callback after 5pm, prefers email; broker phone 02502 533622.","```json
+{""payout"": 2000}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11622,0,2000,2000,correct,1,,754,"Accepted repair estimate £2,500; cover limit £5,000; policy excess £500. Vehicle market value £4,000. First quote £3,250 rejected. Courtesy car provided 5 days. Customer: callback after 5pm, prefers email; broker phone 02502 533622.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11622,1,2000,2000,correct,1,,1002,,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11622,1,2000,2000,correct,1,,965,,"```json
+{""payout"": 2000}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11622,1,2000,2000,correct,1,,916,,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11622,1,2000,2000,correct,1,,2043,CLM-11622: Accepted repair estimate £2500 (Kemp Motors). Cover limit £5000. Excess £500. Courtesy car provided 5 days. Customer wants a call back after 5pm and prefers email for documents.,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-11622,1,2000,2000,correct,1,,690,CLM-11622: Accepted repair estimate £2500 (Kemp Motors). Cover limit £5000. Excess £500. Courtesy car provided 5 days. Customer wants a call back after 5pm and prefers email for documents.,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-11622,1,2000,2000,correct,1,,795,CLM-11622: Accepted repair estimate £2500 (Kemp Motors). Cover limit £5000. Excess £500. Courtesy car provided 5 days. Customer wants a call back after 5pm and prefers email for documents.,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-11622,1,2000,2000,correct,1,,1912,"Accepted repair estimate: £2,500. Cover limit: £5,000. Policy excess: £500.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11622,1,2000,2000,correct,1,,654,"Accepted repair estimate: £2,500. Cover limit: £5,000. Policy excess: £500.","```json
+{""payout"": 2000}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-11622,1,2000,2000,correct,1,,612,"Accepted repair estimate: £2,500. Cover limit: £5,000. Policy excess: £500.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-11622,1,2000,2000,correct,1,,1940,"Accepted repair estimate £2,500; policy cover limit £5,000; excess £500. Courtesy car provided 5 days. Initial Northside quote £3,250 rejected as too high. Customer prefers email and requests callback after 5pm. Broker ph 02502 533622.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-11622,1,2000,2000,correct,1,,597,"Accepted repair estimate £2,500; policy cover limit £5,000; excess £500. Courtesy car provided 5 days. Initial Northside quote £3,250 rejected as too high. Customer prefers email and requests callback after 5pm. Broker ph 02502 533622.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11622,1,2000,2000,correct,1,,747,"Accepted repair estimate £2,500; policy cover limit £5,000; excess £500. Courtesy car provided 5 days. Initial Northside quote £3,250 rejected as too high. Customer prefers email and requests callback after 5pm. Broker ph 02502 533622.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11622,2,2000,2000,correct,1,,945,,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11622,2,2000,2000,correct,1,,943,,"```json
+{""payout"": 2000}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11622,2,2000,2000,correct,1,,923,,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,CLM-11622,2,2000,2000,correct,1,,1862,"CLM-11622: Accepted repair estimate Kemp Motors £2500 (Northside £3250 rejected). Cover limit £5000, excess £500. Courtesy car provided 5 days. Customer: call after 5pm, email documents.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,CLM-11622,2,2000,2000,correct,1,,734,"CLM-11622: Accepted repair estimate Kemp Motors £2500 (Northside £3250 rejected). Cover limit £5000, excess £500. Courtesy car provided 5 days. Customer: call after 5pm, email documents.","```json
+{""payout"": 2000}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,CLM-11622,2,2000,2000,correct,1,,714,"CLM-11622: Accepted repair estimate Kemp Motors £2500 (Northside £3250 rejected). Cover limit £5000, excess £500. Courtesy car provided 5 days. Customer: call after 5pm, email documents.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,CLM-11622,2,2000,2000,correct,1,,2219,"Accepted repair estimate: £2,500. Cover limit: £5,000. Policy excess: £500.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,CLM-11622,2,2000,2000,correct,1,,688,"Accepted repair estimate: £2,500. Cover limit: £5,000. Policy excess: £500.","```json
+{""payout"": 2000}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,CLM-11622,2,2000,2000,correct,1,,605,"Accepted repair estimate: £2,500. Cover limit: £5,000. Policy excess: £500.","{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,CLM-11622,2,2000,2000,correct,1,,2311,CLM-11622: accepted repair estimate £2500. Cover limit £5000. Policy excess £500. Courtesy car provided 5 days. Northside quote £3250 rejected. Broker phone 02502 533622. Customer prefers after-5pm callback and email for documents.,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,CLM-11622,2,2000,2000,correct,1,,824,CLM-11622: accepted repair estimate £2500. Cover limit £5000. Policy excess £500. Courtesy car provided 5 days. Northside quote £3250 rejected. Broker phone 02502 533622. Customer prefers after-5pm callback and email for documents.,"```json
+{""payout"": 2000}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,CLM-11622,2,2000,2000,correct,1,,758,CLM-11622: accepted repair estimate £2500. Cover limit £5000. Policy excess £500. Courtesy car provided 5 days. Northside quote £3250 rejected. Broker phone 02502 533622. Customer prefers after-5pm callback and email for documents.,"{""payout"": 2000}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False

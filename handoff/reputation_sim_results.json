@@ -1,0 +1,386 @@
+{
+ "params": {
+  "n_deployers": 300,
+  "periods": 200,
+  "per_period": 5,
+  "share_sloppy": 0.25,
+  "share_malicious": 0.03,
+  "err_careful": 0.01,
+  "err_sloppy": 0.06,
+  "content_attack": 0.002,
+  "fraud_value": 2000.0,
+  "err_loss": 200.0,
+  "c_comp": 0.0015,
+  "p_err": 0.85,
+  "p_fraud_comp": 0.5,
+  "h_comp": 0.15,
+  "c_auth": 0.0001,
+  "q_auth": 0.97,
+  "h_auth": 0.01,
+  "hold": 5.0,
+  "discover_err": 0.5,
+  "discover_fraud": 1.0,
+  "s_min": 0.05,
+  "tau": 50.0,
+  "switch": 0.02,
+  "portable": false,
+  "longcon_n": 100,
+  "cooldown": 5,
+  "identity_cost": 0.0,
+  "seed": 7
+ },
+ "main": {
+  "P0": {
+   "checks": 1.6,
+   "holds": 773.61,
+   "err_loss": 687.11,
+   "content_fraud": 67.17,
+   "longcon_fraud": 0.0,
+   "total": 1529.49,
+   "attacker_profit_per_identity": 0.0,
+   "attacker_profit_total": 0.0,
+   "newcomer_hold_cost": 0.767,
+   "mature_hold_cost": 0.785,
+   "newcomer_share": 0.672,
+   "newcomer_burden": 500.5
+  },
+  "P1": {
+   "checks": 0.84,
+   "holds": 405.95,
+   "err_loss": 2093.58,
+   "content_fraud": 1605.28,
+   "longcon_fraud": 369.42,
+   "total": 4475.07,
+   "attacker_profit_per_identity": 1429.0,
+   "attacker_profit_total": 110000.0,
+   "newcomer_hold_cost": 0.568,
+   "mature_hold_cost": 0.152,
+   "newcomer_share": 0.613,
+   "newcomer_burden": 337.6
+  },
+  "P2": {
+   "checks": 0.89,
+   "holds": 429.8,
+   "err_loss": 2135.23,
+   "content_fraud": 67.17,
+   "longcon_fraud": 26.87,
+   "total": 2659.96,
+   "attacker_profit_per_identity": 104.0,
+   "attacker_profit_total": 8000.0,
+   "newcomer_hold_cost": 0.575,
+   "mature_hold_cost": 0.197,
+   "newcomer_share": 0.616,
+   "newcomer_burden": 344.1
+  },
+  "P3": {
+   "checks": 0.0,
+   "holds": 0.0,
+   "err_loss": 4639.2,
+   "content_fraud": 3640.43,
+   "longcon_fraud": 517.18,
+   "total": 8796.81,
+   "attacker_profit_per_identity": 2000.0,
+   "attacker_profit_total": 154000.0,
+   "newcomer_hold_cost": 0.0,
+   "mature_hold_cost": 0.0,
+   "newcomer_share": 0.558,
+   "newcomer_burden": 0.0
+  }
+ },
+ "cheap_errors": {
+  "P0": {
+   "checks": 1.6,
+   "holds": 3094.43,
+   "err_loss": 68.71,
+   "content_fraud": 67.17,
+   "longcon_fraud": 0.0,
+   "total": 3231.91,
+   "attacker_profit_per_identity": 0.0,
+   "attacker_profit_total": 0.0,
+   "newcomer_hold_cost": 3.069,
+   "mature_hold_cost": 3.142,
+   "newcomer_share": 0.672,
+   "newcomer_burden": 2001.8
+  },
+  "P1": {
+   "checks": 0.84,
+   "holds": 1623.82,
+   "err_loss": 209.36,
+   "content_fraud": 1605.28,
+   "longcon_fraud": 369.42,
+   "total": 3808.72,
+   "attacker_profit_per_identity": 1429.0,
+   "attacker_profit_total": 110000.0,
+   "newcomer_hold_cost": 2.27,
+   "mature_hold_cost": 0.609,
+   "newcomer_share": 0.613,
+   "newcomer_burden": 1350.3
+  },
+  "P2": {
+   "checks": 0.89,
+   "holds": 1719.2,
+   "err_loss": 213.52,
+   "content_fraud": 67.17,
+   "longcon_fraud": 26.87,
+   "total": 2027.65,
+   "attacker_profit_per_identity": 104.0,
+   "attacker_profit_total": 8000.0,
+   "newcomer_hold_cost": 2.302,
+   "mature_hold_cost": 0.788,
+   "newcomer_share": 0.616,
+   "newcomer_burden": 1376.4
+  },
+  "P3": {
+   "checks": 0.0,
+   "holds": 0.0,
+   "err_loss": 463.92,
+   "content_fraud": 3640.43,
+   "longcon_fraud": 517.18,
+   "total": 4621.53,
+   "attacker_profit_per_identity": 2000.0,
+   "attacker_profit_total": 154000.0,
+   "newcomer_hold_cost": 0.0,
+   "mature_hold_cost": 0.0,
+   "newcomer_share": 0.558,
+   "newcomer_burden": 0.0
+  }
+ },
+ "longcon": {
+  "10": {
+   "P1": 50000.0,
+   "P2": 4000.0
+  },
+  "25": {
+   "P1": 106000.0,
+   "P2": 0.0
+  },
+  "50": {
+   "P1": 142000.0,
+   "P2": 4000.0
+  },
+  "100": {
+   "P1": 110000.0,
+   "P2": 8000.0
+  },
+  "200": {
+   "P1": 80000.0,
+   "P2": 0.0
+  },
+  "400": {
+   "P1": 42000.0,
+   "P2": 2000.0
+  }
+ },
+ "newcomer": {
+  "baseline|False": {
+   "checks": 0.89,
+   "holds": 429.8,
+   "err_loss": 2135.23,
+   "content_fraud": 67.17,
+   "longcon_fraud": 26.87,
+   "total": 2659.96,
+   "attacker_profit_per_identity": 104.0,
+   "attacker_profit_total": 8000.0,
+   "newcomer_hold_cost": 0.575,
+   "mature_hold_cost": 0.197,
+   "newcomer_share": 0.616,
+   "newcomer_burden": 344.1
+  },
+  "baseline|True": {
+   "checks": 0.79,
+   "holds": 375.85,
+   "err_loss": 2251.42,
+   "content_fraud": 134.33,
+   "longcon_fraud": 26.87,
+   "total": 2789.26,
+   "attacker_profit_per_identity": 104.0,
+   "attacker_profit_total": 8000.0,
+   "newcomer_hold_cost": 0.571,
+   "mature_hold_cost": 0.167,
+   "newcomer_share": 0.515,
+   "newcomer_burden": 285.7
+  },
+  "cheap errors|False": {
+   "checks": 0.89,
+   "holds": 1719.2,
+   "err_loss": 213.52,
+   "content_fraud": 67.17,
+   "longcon_fraud": 26.87,
+   "total": 2027.65,
+   "attacker_profit_per_identity": 104.0,
+   "attacker_profit_total": 8000.0,
+   "newcomer_hold_cost": 2.302,
+   "mature_hold_cost": 0.788,
+   "newcomer_share": 0.616,
+   "newcomer_burden": 1376.4
+  },
+  "cheap errors|True": {
+   "checks": 0.79,
+   "holds": 1503.39,
+   "err_loss": 225.14,
+   "content_fraud": 134.33,
+   "longcon_fraud": 26.87,
+   "total": 1890.52,
+   "attacker_profit_per_identity": 104.0,
+   "attacker_profit_total": 8000.0,
+   "newcomer_hold_cost": 2.285,
+   "mature_hold_cost": 0.667,
+   "newcomer_share": 0.515,
+   "newcomer_burden": 1142.8
+  }
+ },
+ "crossover": {
+  "0.0": {
+   "P1": 4451.85,
+   "P2": 2614.86
+  },
+  "0.01": {
+   "P1": 4475.07,
+   "P2": 2659.96
+  },
+  "0.05": {
+   "P1": 4566.02,
+   "P2": 2838.5
+  },
+  "0.1": {
+   "P1": 4678.57,
+   "P2": 3062.91
+  },
+  "0.2": {
+   "P1": 4903.36,
+   "P2": 3513.93
+  },
+  "0.4": {
+   "P1": 5361.0,
+   "P2": 4409.67
+  }
+ },
+ "sweeps": {
+  "hold=2": {
+   "P0": 1065.32,
+   "P1": 4231.5,
+   "P2": 2402.08,
+   "P3": 8796.81
+  },
+  "hold=5": {
+   "P0": 1529.49,
+   "P1": 4475.07,
+   "P2": 2659.96,
+   "P3": 8796.81
+  },
+  "hold=20": {
+   "P0": 3850.31,
+   "P1": 5692.94,
+   "P2": 3949.36,
+   "P3": 8796.81
+  },
+  "content_attack=0.0005": {
+   "P0": 1518.99,
+   "P1": 3365.11,
+   "P2": 2605.89,
+   "P3": 6035.59
+  },
+  "content_attack=0.002": {
+   "P0": 1529.49,
+   "P1": 4475.07,
+   "P2": 2659.96,
+   "P3": 8796.81
+  },
+  "content_attack=0.01": {
+   "P0": 1734.33,
+   "P1": 8901.39,
+   "P2": 2772.16,
+   "P3": 24068.48
+  },
+  "s_min=0.01": {
+   "P0": 1529.49,
+   "P1": 4711.18,
+   "P2": 2636.1,
+   "P3": 8796.81
+  },
+  "s_min=0.05": {
+   "P0": 1529.49,
+   "P1": 4475.07,
+   "P2": 2659.96,
+   "P3": 8796.81
+  },
+  "s_min=0.2": {
+   "P0": 1529.49,
+   "P1": 3811.89,
+   "P2": 2366.6,
+   "P3": 8796.81
+  },
+  "share_malicious=0.0": {
+   "P0": 1560.11,
+   "P1": 4276.61,
+   "P2": 2624.1,
+   "P3": 8743.34
+  },
+  "share_malicious=0.03": {
+   "P0": 1529.49,
+   "P1": 4475.07,
+   "P2": 2659.96,
+   "P3": 8796.81
+  },
+  "share_malicious=0.1": {
+   "P0": 1524.03,
+   "P1": 4983.07,
+   "P2": 2536.62,
+   "P3": 9523.1
+  },
+  "identity_cost=0": {
+   "P0": 1529.49,
+   "P1": 4475.07,
+   "P2": 2659.96,
+   "P3": 8796.81
+  },
+  "identity_cost=500": {
+   "P0": 1529.49,
+   "P1": 4475.07,
+   "P2": 2659.96,
+   "P3": 8796.81
+  },
+  "identity_cost=5000": {
+   "P0": 1529.49,
+   "P1": 4475.07,
+   "P2": 2659.96,
+   "P3": 8796.81
+  },
+  "err_loss=20": {
+   "P0": 911.09,
+   "P1": 2590.85,
+   "P2": 738.25,
+   "P3": 4621.53
+  },
+  "err_loss=200": {
+   "P0": 1529.49,
+   "P1": 4475.07,
+   "P2": 2659.96,
+   "P3": 8796.81
+  },
+  "err_loss=1000": {
+   "P0": 4277.95,
+   "P1": 12849.41,
+   "P2": 11200.86,
+   "P3": 27353.6
+  },
+  "h_comp=0.02": {
+   "P0": 899.96,
+   "P1": 4111.91,
+   "P2": 2231.75,
+   "P3": 8796.81
+  },
+  "h_comp=0.15": {
+   "P0": 1529.49,
+   "P1": 4475.07,
+   "P2": 2659.96,
+   "P3": 8796.81
+  },
+  "h_comp=0.3": {
+   "P0": 2304.95,
+   "P1": 4669.79,
+   "P2": 2983.12,
+   "P3": 8796.81
+  }
+ }
+}
