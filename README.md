@@ -15,6 +15,8 @@ All files are in `handoff/`, laid out as they were when the experiments ran: scr
 - `results_*.csv`: one row per handoff, call or reply, with the prompt-relevant fields and the score.
 - `results_*_calls.jsonl`: a cache of every model call (key, reply text, tokens, cost). Rerunning a script with its cache present reuses the saved replies at no cost; move the cache away for a fresh run.
 - `results_*_summary.json`, `results_*_profiles*.json`: summaries the scripts write.
+- `handoff_calls.py`: the shared call helper used by the December experiments (keyed cache, spend cap, low reasoning effort, safe across threads).
+- `writeups/` (at the top of the repository): write-ups of the December 2026 experiments, in Markdown. The November write-ups are the Google Docs linked in the table.
 - `archive/`: the exact versions of `handoff_teams.py` and `handoff_bench.py` that produced experiment 6 and the configuration benchmark. Both files were extended afterwards for later experiments. To rerun those experiments exactly, copy the archived file into a fresh folder under its original name.
 
 ## Experiments
@@ -42,6 +44,14 @@ All files are in `handoff/`, laid out as they were when the experiments ran: scr
 | Track record | `handoff_record.py`, `record_stimuli.json` | results_record.csv, results_record_calls.jsonl | track-record predictions, the track record |
 | Why a track record helped | `handoff_record2.py` | results_record2.csv (calls in results_record_calls.jsonl) | follow-up predictions, why a track record helped |
 | Reputation simulation (no model calls) | `reputation_sim.py` | reputation_sim_results.json | the reputation simulation |
+| Frontier rerun: assumption readback (December) | `handoff_frontier.py` | results_frontier_base.csv, results_frontier_readback.csv, results_frontier_calls.jsonl | [frontier readback](writeups/2026-12-08_frontier_readback.md) |
+| Readback triggered only when it matters | `handoff_triggered.py` | results_triggered_confidence.csv (calls in results_frontier_calls.jsonl) | [triggered readback](writeups/2026-12-09_triggered_readback.md) |
+| Second domain: supplier invoices | `handoff_quotes.py` | results_quotes_*.csv, results_quotes_calls.jsonl | [second domain](writeups/2026-12-09_second_domain_invoices.md) |
+| A differently shaped task: incident triage | `handoff_triage.py` | results_triage.csv | [triage](writeups/2026-12-09_triage.md) |
+| Longer chains | `handoff_chains.py` | results_chains.csv, results_chains_calls.jsonl | [chains](writeups/2026-12-09_chains.md) |
+| The permission test | `handoff_permission.py` | results_permission*.csv, results_permission*_calls.jsonl | [permission](writeups/2026-12-09_permission.md) |
+| Frontier rerun: tailored injections | `handoff_targeted_frontier.py` | results_targeted_frontier_* | [frontier injections](writeups/2026-12-09_targeted_frontier.md) |
+| Shorthand and legibility | `handoff_shorthand.py` | results_shorthand.csv, results_shorthand_calls.jsonl | [shorthand](writeups/2026-12-09_shorthand.md) |
 
 Two earlier checker experiments (does checker independence matter, and does blind checking help?) ran in Google Colab on maths word problems. Their code is printed in full in their write-ups (checker experiment 1, checker experiment 2); their results files stayed in Colab and are not included.
 

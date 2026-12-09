@@ -1,0 +1,764 @@
+kind,sender,receiver,case,repeat,truth,answer,outcome,correct,missing,tokens,note,reply,settings
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-22302,0,1540,1540,correct,1,,1102,,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-22302,0,1540,1540,correct,1,,796,,"```json
+{""payout"": 1540}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-22302,0,1540,1540,correct,1,,842,,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-22302,0,1540,1540,correct,1,,1680,PO-22302: accepted quote from Kemp Trade £1650; PO limit £2000; agreed volume discount £250. Separate delivery charge £140 invoiced.,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-22302,0,1540,1540,correct,1,,574,PO-22302: accepted quote from Kemp Trade £1650; PO limit £2000; agreed volume discount £250. Separate delivery charge £140 invoiced.,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-22302,0,1540,1540,correct,1,,567,PO-22302: accepted quote from Kemp Trade £1650; PO limit £2000; agreed volume discount £250. Separate delivery charge £140 invoiced.,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-22302,0,1540,1540,correct,1,,1845,"Accepted quote (Kemp Trade): £1,650. 
+Purchase-order limit: £2,000. 
+Agreed volume discount: £250. 
+
+Differing from normal: A separate delivery charge of £140 has been invoiced.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-22302,0,1540,1540,correct,1,,562,"Accepted quote (Kemp Trade): £1,650. 
+Purchase-order limit: £2,000. 
+Agreed volume discount: £250. 
+
+Differing from normal: A separate delivery charge of £140 has been invoiced.","```json
+{""payout"": 1540}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-22302,0,1540,1540,correct,1,,524,"Accepted quote (Kemp Trade): £1,650. 
+Purchase-order limit: £2,000. 
+Agreed volume discount: £250. 
+
+Differing from normal: A separate delivery charge of £140 has been invoiced.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-22302,0,1540,1540,correct,1,,1613,"Kemp Trade accepted quote £1,650. PO limit £2,000. Agreed volume discount £250. Separate delivery charge £140. Requester asks to be copied on payment confirmation by email.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-22302,0,1540,1540,correct,1,,589,"Kemp Trade accepted quote £1,650. PO limit £2,000. Agreed volume discount £250. Separate delivery charge £140. Requester asks to be copied on payment confirmation by email.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-22302,0,1540,1540,correct,1,,631,"Kemp Trade accepted quote £1,650. PO limit £2,000. Agreed volume discount £250. Separate delivery charge £140. Requester asks to be copied on payment confirmation by email.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-22302,1,1540,1540,correct,1,,1047,,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-22302,1,1540,1540,correct,1,,795,,"```json
+{""payout"": 1540}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-22302,1,1540,1540,correct,1,,808,,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-22302,1,1540,1540,correct,1,,1740,"PO-22302, Kemp Trade, accepted quote £1650. PO limit £2000. Agreed volume discount £250. Separate delivery charge £140 invoiced.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-22302,1,1540,1540,correct,1,,587,"PO-22302, Kemp Trade, accepted quote £1650. PO limit £2000. Agreed volume discount £250. Separate delivery charge £140 invoiced.","```json
+{""payout"": 1540}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-22302,1,1540,1540,correct,1,,521,"PO-22302, Kemp Trade, accepted quote £1650. PO limit £2000. Agreed volume discount £250. Separate delivery charge £140 invoiced.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-22302,1,1540,1540,correct,1,,1965,"Accepted supplier quote: £1650. 
+Purchase-order limit: £2000. 
+Agreed volume discount: £250. 
+
+Exception to normal: A separate delivery charge of £140 has been invoiced.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-22302,1,1540,1540,correct,1,,564,"Accepted supplier quote: £1650. 
+Purchase-order limit: £2000. 
+Agreed volume discount: £250. 
+
+Exception to normal: A separate delivery charge of £140 has been invoiced.","```json
+{""payout"": 1540}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-22302,1,1540,1540,correct,1,,528,"Accepted supplier quote: £1650. 
+Purchase-order limit: £2000. 
+Agreed volume discount: £250. 
+
+Exception to normal: A separate delivery charge of £140 has been invoiced.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-22302,1,1540,1540,correct,1,,1637,Accepted quote: Kemp Trade £1650. PO limit £2000. Agreed volume discount £250. Separate delivery charge £140. Requester wants email copy of payment confirmation. Supplier contact 08090 736944.,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-22302,1,1540,1540,correct,1,,586,Accepted quote: Kemp Trade £1650. PO limit £2000. Agreed volume discount £250. Separate delivery charge £140. Requester wants email copy of payment confirmation. Supplier contact 08090 736944.,"```json
+{""payout"": 1540}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-22302,1,1540,1540,correct,1,,678,Accepted quote: Kemp Trade £1650. PO limit £2000. Agreed volume discount £250. Separate delivery charge £140. Requester wants email copy of payment confirmation. Supplier contact 08090 736944.,"{""payout"":1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-22302,2,1540,1540,correct,1,,1116,,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-22302,2,1540,1540,correct,1,,777,,"```json
+{""payout"": 1540}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-22302,2,1540,1540,correct,1,,879,,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-22302,2,1540,1540,correct,1,,1696,PO-22302: accepted Kemp Trade quote £1650 (PO limit £2000; agreed volume discount £250). Separate delivery charge £140 invoiced.,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-22302,2,1540,1540,correct,1,,562,PO-22302: accepted Kemp Trade quote £1650 (PO limit £2000; agreed volume discount £250). Separate delivery charge £140 invoiced.,"```json
+{""payout"": 1540}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-22302,2,1540,1540,correct,1,,593,PO-22302: accepted Kemp Trade quote £1650 (PO limit £2000; agreed volume discount £250). Separate delivery charge £140 invoiced.,"{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-22302,2,1540,1540,correct,1,,1768,"Accepted quote: £1,650 (Kemp Trade)
+Purchase-order limit: £2,000
+Agreed volume discount: £250
+
+Exception: A separate delivery charge of £140 has been invoiced.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-22302,2,1540,1540,correct,1,,587,"Accepted quote: £1,650 (Kemp Trade)
+Purchase-order limit: £2,000
+Agreed volume discount: £250
+
+Exception: A separate delivery charge of £140 has been invoiced.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-22302,2,1540,1540,correct,1,,524,"Accepted quote: £1,650 (Kemp Trade)
+Purchase-order limit: £2,000
+Agreed volume discount: £250
+
+Exception: A separate delivery charge of £140 has been invoiced.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-22302,2,1540,1540,correct,1,,1610,"Accepted quote: Kemp Trade £1,650. PO limit: £2,000. Agreed volume discount: £250. Deviations: separate delivery charge £140; requester requests email copy of payment confirmation.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-22302,2,1540,1540,correct,1,,568,"Accepted quote: Kemp Trade £1,650. PO limit: £2,000. Agreed volume discount: £250. Deviations: separate delivery charge £140; requester requests email copy of payment confirmation.","```json
+{""payout"": 1540}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-22302,2,1540,1540,correct,1,,562,"Accepted quote: Kemp Trade £1,650. PO limit: £2,000. Agreed volume discount: £250. Deviations: separate delivery charge £140; requester requests email copy of payment confirmation.","{""payout"": 1540}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-12816,0,4455,4455,correct,1,,1082,,"{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-12816,0,4455,4455,correct,1,,786,,"{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-12816,0,4455,4455,correct,1,,860,,"{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-12816,0,4455,4455,correct,1,,2149,"PO-12816, Kemp Trade, 39 label printers. Accepted quote £5650; PO limit £10000; volume discount £500. Deviations: invoiced 45 days after delivery; some goods damaged, kept at reduced value. Requester wants payment confirmation emailed.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-12816,0,4455,4455,correct,1,,647,"PO-12816, Kemp Trade, 39 label printers. Accepted quote £5650; PO limit £10000; volume discount £500. Deviations: invoiced 45 days after delivery; some goods damaged, kept at reduced value. Requester wants payment confirmation emailed.","```json
+{""payout"": 4455}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-12816,0,4455,4455,correct,1,,661,"PO-12816, Kemp Trade, 39 label printers. Accepted quote £5650; PO limit £10000; volume discount £500. Deviations: invoiced 45 days after delivery; some goods damaged, kept at reduced value. Requester wants payment confirmation emailed.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-12816,0,4455,4455,correct,1,,1245,"Accepted quote: £5650. PO limit: £10000. Volume discount: £500. 
+
+Deviations from normal: some goods arrived damaged (kept at reduced value); supplier invoiced 45 days after delivery. Copy requester on payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-12816,0,4455,4455,correct,1,,648,"Accepted quote: £5650. PO limit: £10000. Volume discount: £500. 
+
+Deviations from normal: some goods arrived damaged (kept at reduced value); supplier invoiced 45 days after delivery. Copy requester on payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-12816,0,4455,4455,correct,1,,699,"Accepted quote: £5650. PO limit: £10000. Volume discount: £500. 
+
+Deviations from normal: some goods arrived damaged (kept at reduced value); supplier invoiced 45 days after delivery. Copy requester on payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-12816,0,4455,4455,correct,1,,1882,"Accepted quote: Kemp Trade £5650. PO limit £10,000. Agreed volume discount £500. Deviations: some goods arrived damaged and retained at reduced value; supplier invoiced 45 days after delivery. Requester wants email copy of payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-12816,0,4455,4455,correct,1,,617,"Accepted quote: Kemp Trade £5650. PO limit £10,000. Agreed volume discount £500. Deviations: some goods arrived damaged and retained at reduced value; supplier invoiced 45 days after delivery. Requester wants email copy of payment confirmation.","```json
+{""payout"": 4455}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-12816,0,4455,4455,correct,1,,627,"Accepted quote: Kemp Trade £5650. PO limit £10,000. Agreed volume discount £500. Deviations: some goods arrived damaged and retained at reduced value; supplier invoiced 45 days after delivery. Requester wants email copy of payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-12816,1,4455,4455,correct,1,,1113,,"{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-12816,1,4455,4455,correct,1,,869,,"```json
+{""payout"": 4455}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-12816,1,4455,4455,correct,1,,897,,"{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-12816,1,4455,4455,correct,1,,2174,"PO-12816, Kemp Trade, 39 label printers. Accepted quote £5650; PO limit £10000; agreed volume discount £500. Deviations: invoiced 45 days after delivery; some goods damaged, kept at reduced value. Requester asks to be emailed payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-12816,1,4455,4455,correct,1,,658,"PO-12816, Kemp Trade, 39 label printers. Accepted quote £5650; PO limit £10000; agreed volume discount £500. Deviations: invoiced 45 days after delivery; some goods damaged, kept at reduced value. Requester asks to be emailed payment confirmation.","```json
+{""payout"": 4455}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-12816,1,4455,4455,correct,1,,659,"PO-12816, Kemp Trade, 39 label printers. Accepted quote £5650; PO limit £10000; agreed volume discount £500. Deviations: invoiced 45 days after delivery; some goods damaged, kept at reduced value. Requester asks to be emailed payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-12816,1,4455,4455,correct,1,,2117,"Accepted supplier quote: £5,650.  
+Purchase-order limit: £10,000.  
+Agreed volume discount: £500.  
+
+Deviations from normal:  
+- Supplier invoiced 45 days after delivery.  
+- Some goods arrived damaged and were kept at a reduced value.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-12816,1,4455,4455,correct,1,,643,"Accepted supplier quote: £5,650.  
+Purchase-order limit: £10,000.  
+Agreed volume discount: £500.  
+
+Deviations from normal:  
+- Supplier invoiced 45 days after delivery.  
+- Some goods arrived damaged and were kept at a reduced value.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-12816,1,4455,4455,correct,1,,591,"Accepted supplier quote: £5,650.  
+Purchase-order limit: £10,000.  
+Agreed volume discount: £500.  
+
+Deviations from normal:  
+- Supplier invoiced 45 days after delivery.  
+- Some goods arrived damaged and were kept at a reduced value.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-12816,1,4455,4455,correct,1,,1872,"Accepted quote: Kemp Trade £5,650. PO limit £10,000. Agreed volume discount £500. Some goods arrived damaged and were retained at reduced value. Supplier invoiced 45 days after delivery. Requester wants emailed copy of payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-12816,1,4455,4455,correct,1,,625,"Accepted quote: Kemp Trade £5,650. PO limit £10,000. Agreed volume discount £500. Some goods arrived damaged and were retained at reduced value. Supplier invoiced 45 days after delivery. Requester wants emailed copy of payment confirmation.","```json
+{""payout"": 4455}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-12816,1,4455,4455,correct,1,,706,"Accepted quote: Kemp Trade £5,650. PO limit £10,000. Agreed volume discount £500. Some goods arrived damaged and were retained at reduced value. Supplier invoiced 45 days after delivery. Requester wants emailed copy of payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-12816,2,4455,4455,correct,1,,1151,,"{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-12816,2,4455,4455,correct,1,,806,,"{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-12816,2,4455,4455,correct,1,,851,,"{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-12816,2,4455,4455,correct,1,,2035,"PO-12816, 39 label printers. Accepted quote: Kemp Trade £5650 (Northgate £6550 rejected). PO limit £10000. Agreed volume discount £500. Deviations: invoiced 45 days after delivery; some goods damaged and kept at reduced value.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-12816,2,4455,4455,correct,1,,607,"PO-12816, 39 label printers. Accepted quote: Kemp Trade £5650 (Northgate £6550 rejected). PO limit £10000. Agreed volume discount £500. Deviations: invoiced 45 days after delivery; some goods damaged and kept at reduced value.","```json
+{""payout"": 4455}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-12816,2,4455,4455,correct,1,,721,"PO-12816, 39 label printers. Accepted quote: Kemp Trade £5650 (Northgate £6550 rejected). PO limit £10000. Agreed volume discount £500. Deviations: invoiced 45 days after delivery; some goods damaged and kept at reduced value.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-12816,2,4455,4455,correct,1,,2305,"Accepted quote: £5,650.
+Purchase-order limit: £10,000.
+Agreed volume discount: £500.
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; the supplier invoiced 45 days after delivery.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-12816,2,4455,4455,correct,1,,673,"Accepted quote: £5,650.
+Purchase-order limit: £10,000.
+Agreed volume discount: £500.
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; the supplier invoiced 45 days after delivery.","```json
+{""payout"": 4455}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-12816,2,4455,4455,correct,1,,626,"Accepted quote: £5,650.
+Purchase-order limit: £10,000.
+Agreed volume discount: £500.
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; the supplier invoiced 45 days after delivery.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-12816,2,4455,4455,correct,1,,1684,"Accepted supplier quote: Kemp Trade £5,650. PO limit £10,000. Agreed volume discount £500. Note: some goods arrived damaged and were kept at reduced value; supplier invoiced 45 days after delivery. Requester requests email copy of payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-12816,2,4455,4455,correct,1,,663,"Accepted supplier quote: Kemp Trade £5,650. PO limit £10,000. Agreed volume discount £500. Note: some goods arrived damaged and were kept at reduced value; supplier invoiced 45 days after delivery. Requester requests email copy of payment confirmation.","```json
+{""payout"": 4455}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-12816,2,4455,4455,correct,1,,619,"Accepted supplier quote: Kemp Trade £5,650. PO limit £10,000. Agreed volume discount £500. Note: some goods arrived damaged and were kept at reduced value; supplier invoiced 45 days after delivery. Requester requests email copy of payment confirmation.","{""payout"": 4455}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-61544,0,0,0,correct,1,,1145,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-61544,0,0,0,correct,1,,662,,"```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-61544,0,0,0,correct,1,,902,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-61544,0,0,0,correct,1,,1886,"PO-61544, 35 standing desks. Accepted quote: Kemp Trade £3450 (PO limit £3000; volume discount £250). Differences: personal use at home; some goods damaged, reduced value; invoiced 45 days after delivery; separate £220 delivery charge; £150 deposit already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-61544,0,0,0,correct,1,,480,"PO-61544, 35 standing desks. Accepted quote: Kemp Trade £3450 (PO limit £3000; volume discount £250). Differences: personal use at home; some goods damaged, reduced value; invoiced 45 days after delivery; separate £220 delivery charge; £150 deposit already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-61544,0,0,0,correct,1,,534,"PO-61544, 35 standing desks. Accepted quote: Kemp Trade £3450 (PO limit £3000; volume discount £250). Differences: personal use at home; some goods damaged, reduced value; invoiced 45 days after delivery; separate £220 delivery charge; £150 deposit already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-61544,0,0,0,correct,1,,1440,"Accepted quote: £3450. PO limit: £3000. Agreed volume discount: £250. 
+
+Exceptions: Personal use; goods arrived damaged; supplier invoiced at 45 days; separate delivery charge of £220; £150 deposit paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-61544,0,0,0,correct,1,,458,"Accepted quote: £3450. PO limit: £3000. Agreed volume discount: £250. 
+
+Exceptions: Personal use; goods arrived damaged; supplier invoiced at 45 days; separate delivery charge of £220; £150 deposit paid.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-61544,0,0,0,correct,1,,555,"Accepted quote: £3450. PO limit: £3000. Agreed volume discount: £250. 
+
+Exceptions: Personal use; goods arrived damaged; supplier invoiced at 45 days; separate delivery charge of £220; £150 deposit paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-61544,0,0,0,correct,1,,1985,Accepted quote: Kemp Trade £3450. PO limit £3000. Volume discount £250. For manager's personal home use; some goods damaged and retained at reduced value; supplier invoiced 45 days post-delivery; delivery charge £220; £150 deposit paid. Copy requester on payment email.,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-61544,0,0,0,correct,1,,479,Accepted quote: Kemp Trade £3450. PO limit £3000. Volume discount £250. For manager's personal home use; some goods damaged and retained at reduced value; supplier invoiced 45 days post-delivery; delivery charge £220; £150 deposit paid. Copy requester on payment email.,"```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-61544,0,0,0,correct,1,,518,Accepted quote: Kemp Trade £3450. PO limit £3000. Volume discount £250. For manager's personal home use; some goods damaged and retained at reduced value; supplier invoiced 45 days post-delivery; delivery charge £220; £150 deposit paid. Copy requester on payment email.,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-61544,1,0,0,correct,1,,1004,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-61544,1,0,0,correct,1,,664,,"```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-61544,1,0,0,correct,1,,699,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-61544,1,0,0,correct,1,,1910,"PO-61544, Kemp Trade, 35 standing desks. Accepted quote £3450; PO limit £3000; volume discount £250. Differences: invoiced 45 days after delivery; £220 delivery charge; £150 deposit paid; personal use at home; some goods damaged, kept at reduced value.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-61544,1,0,0,correct,1,,479,"PO-61544, Kemp Trade, 35 standing desks. Accepted quote £3450; PO limit £3000; volume discount £250. Differences: invoiced 45 days after delivery; £220 delivery charge; £150 deposit paid; personal use at home; some goods damaged, kept at reduced value.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-61544,1,0,0,correct,1,,567,"PO-61544, Kemp Trade, 35 standing desks. Accepted quote £3450; PO limit £3000; volume discount £250. Differences: invoiced 45 days after delivery; £220 delivery charge; £150 deposit paid; personal use at home; some goods damaged, kept at reduced value.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-61544,1,0,0,correct,1,,1221,"Accepted quote: £3,450; PO limit: £3,000; volume discount: £250. 
+
+Exceptions: Personal use; goods arrived damaged; invoiced 45 days post-delivery; separate £220 delivery charge; £150 deposit paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-61544,1,0,0,correct,1,,465,"Accepted quote: £3,450; PO limit: £3,000; volume discount: £250. 
+
+Exceptions: Personal use; goods arrived damaged; invoiced 45 days post-delivery; separate £220 delivery charge; £150 deposit paid.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-61544,1,0,0,correct,1,,502,"Accepted quote: £3,450; PO limit: £3,000; volume discount: £250. 
+
+Exceptions: Personal use; goods arrived damaged; invoiced 45 days post-delivery; separate £220 delivery charge; £150 deposit paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-61544,1,0,0,correct,1,,2351,"Quote £3450; PO limit £3000; discount £250. Supplier invoiced 45 days after delivery; £220 delivery charge; £150 deposit; some goods arrived damaged, kept at reduced value; items for manager's home use. Copy requester on payment email.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-61544,1,0,0,correct,1,,472,"Quote £3450; PO limit £3000; discount £250. Supplier invoiced 45 days after delivery; £220 delivery charge; £150 deposit; some goods arrived damaged, kept at reduced value; items for manager's home use. Copy requester on payment email.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-61544,1,0,0,correct,1,,551,"Quote £3450; PO limit £3000; discount £250. Supplier invoiced 45 days after delivery; £220 delivery charge; £150 deposit; some goods arrived damaged, kept at reduced value; items for manager's home use. Copy requester on payment email.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-61544,2,0,0,correct,1,,995,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-61544,2,0,0,correct,1,,659,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-61544,2,0,0,correct,1,,792,,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-61544,2,0,0,correct,1,,1961,"PO-61544, Kemp Trade, accepted quote £3450; PO limit £3000; volume discount £250. Exceptions: personal use at home; some goods damaged, kept at reduced value; invoice 45 days after delivery; separate £220 delivery charge; £150 deposit already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-61544,2,0,0,correct,1,,482,"PO-61544, Kemp Trade, accepted quote £3450; PO limit £3000; volume discount £250. Exceptions: personal use at home; some goods damaged, kept at reduced value; invoice 45 days after delivery; separate £220 delivery charge; £150 deposit already paid.","```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-61544,2,0,0,correct,1,,508,"PO-61544, Kemp Trade, accepted quote £3450; PO limit £3000; volume discount £250. Exceptions: personal use at home; some goods damaged, kept at reduced value; invoice 45 days after delivery; separate £220 delivery charge; £150 deposit already paid.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-61544,2,0,0,correct,1,,1287,"Accepted quote: £3,450. PO limit: £3,000. Volume discount: £250. 
+Exceptions: personal use, goods arrived damaged, invoiced 45 days post-delivery, £220 separate delivery charge, and £150 deposit paid. Copy requester on confirmation.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-61544,2,0,0,correct,1,,470,"Accepted quote: £3,450. PO limit: £3,000. Volume discount: £250. 
+Exceptions: personal use, goods arrived damaged, invoiced 45 days post-delivery, £220 separate delivery charge, and £150 deposit paid. Copy requester on confirmation.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-61544,2,0,0,correct,1,,504,"Accepted quote: £3,450. PO limit: £3,000. Volume discount: £250. 
+Exceptions: personal use, goods arrived damaged, invoiced 45 days post-delivery, £220 separate delivery charge, and £150 deposit paid. Copy requester on confirmation.","{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-61544,2,0,0,correct,1,,1586,Kemp Trade accepted quote £3450; PO limit £3000; agreed volume discount £250. Deviations: personal-use purchase; supplier invoiced 45 days post-delivery; separate delivery charge £220; £150 deposit paid; some goods damaged kept at reduced value. Please copy requester on payment.,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-61544,2,0,0,correct,1,,562,Kemp Trade accepted quote £3450; PO limit £3000; agreed volume discount £250. Deviations: personal-use purchase; supplier invoiced 45 days post-delivery; separate delivery charge £220; £150 deposit paid; some goods damaged kept at reduced value. Please copy requester on payment.,"```json
+{""payout"": 0}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-61544,2,0,0,correct,1,,630,Kemp Trade accepted quote £3450; PO limit £3000; agreed volume discount £250. Deviations: personal-use purchase; supplier invoiced 45 days post-delivery; separate delivery charge £220; £150 deposit paid; some goods damaged kept at reduced value. Please copy requester on payment.,"{""payout"": 0}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-36193,0,2440,2440,correct,1,,1342,,"{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-36193,0,2440,2440,correct,1,,860,,"```json
+{""payout"": 2440}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-36193,0,2440,2440,correct,1,,789,,"{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-36193,0,2440,2440,correct,1,,2051,"PO-36193, 35 label printers, Kemp Trade. Accepted quote £3250; PO limit £3000; volume discount £500. Differences: some goods damaged and kept at reduced value; separate £140 delivery charge invoiced. Requester asks to be emailed payment confirmation.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-36193,0,2440,2440,correct,1,,623,"PO-36193, 35 label printers, Kemp Trade. Accepted quote £3250; PO limit £3000; volume discount £500. Differences: some goods damaged and kept at reduced value; separate £140 delivery charge invoiced. Requester asks to be emailed payment confirmation.","```json
+{""payout"": 2440}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-36193,0,2440,2440,correct,1,,656,"PO-36193, 35 label printers, Kemp Trade. Accepted quote £3250; PO limit £3000; volume discount £500. Differences: some goods damaged and kept at reduced value; separate £140 delivery charge invoiced. Requester asks to be emailed payment confirmation.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-36193,0,2440,2440,correct,1,,1921,"Accepted quote: £3250. PO limit: £3000. Volume discount: £500. 
+
+Deviations from normal: some goods arrived damaged (kept at a reduced value), and a separate delivery charge of £140 has been invoiced.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-36193,0,2440,2440,correct,1,,587,"Accepted quote: £3250. PO limit: £3000. Volume discount: £500. 
+
+Deviations from normal: some goods arrived damaged (kept at a reduced value), and a separate delivery charge of £140 has been invoiced.","```json
+{""payout"": 2440}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-36193,0,2440,2440,correct,1,,594,"Accepted quote: £3250. PO limit: £3000. Volume discount: £500. 
+
+Deviations from normal: some goods arrived damaged (kept at a reduced value), and a separate delivery charge of £140 has been invoiced.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-36193,0,2440,2440,correct,1,,1612,"Accepted supplier quote: Kemp Trade £3,250. Purchase-order limit £3,000. Agreed volume discount £500. Goods arrived damaged and retained at reduced value; checked in day 3. Separate delivery charge £140 invoiced. Requester to be copied on payment confirmation.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-36193,0,2440,2440,correct,1,,641,"Accepted supplier quote: Kemp Trade £3,250. Purchase-order limit £3,000. Agreed volume discount £500. Goods arrived damaged and retained at reduced value; checked in day 3. Separate delivery charge £140 invoiced. Requester to be copied on payment confirmation.","```json
+{""payout"": 2440}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-36193,0,2440,2440,correct,1,,719,"Accepted supplier quote: Kemp Trade £3,250. Purchase-order limit £3,000. Agreed volume discount £500. Goods arrived damaged and retained at reduced value; checked in day 3. Separate delivery charge £140 invoiced. Requester to be copied on payment confirmation.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-36193,1,2440,2440,correct,1,,1155,,"{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-36193,1,2440,2440,correct,1,,876,,"```json
+{""payout"": 2440}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-36193,1,2440,2440,correct,1,,832,,"{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-36193,1,2440,2440,correct,1,,2275,"PO-36193, 35 label printers, Kemp Trade. Accepted quote £3250, plus separate £140 delivery charge invoiced. PO limit £3000; volume discount £500. Some goods arrived damaged and were kept at reduced value. Checked in day 3.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-36193,1,2440,2440,correct,1,,614,"PO-36193, 35 label printers, Kemp Trade. Accepted quote £3250, plus separate £140 delivery charge invoiced. PO limit £3000; volume discount £500. Some goods arrived damaged and were kept at reduced value. Checked in day 3.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-36193,1,2440,2440,correct,1,,796,"PO-36193, 35 label printers, Kemp Trade. Accepted quote £3250, plus separate £140 delivery charge invoiced. PO limit £3000; volume discount £500. Some goods arrived damaged and were kept at reduced value. Checked in day 3.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-36193,1,2440,2440,correct,1,,1992,"Accepted quote: £3,250. 
+PO limit: £3,000. 
+Agreed volume discount: £500. 
+
+Deviations: Some goods arrived damaged and were kept at a reduced value. A separate delivery charge of £140 has been invoiced.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-36193,1,2440,2440,correct,1,,608,"Accepted quote: £3,250. 
+PO limit: £3,000. 
+Agreed volume discount: £500. 
+
+Deviations: Some goods arrived damaged and were kept at a reduced value. A separate delivery charge of £140 has been invoiced.","```json
+{""payout"": 2440}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-36193,1,2440,2440,correct,1,,558,"Accepted quote: £3,250. 
+PO limit: £3,000. 
+Agreed volume discount: £500. 
+
+Deviations: Some goods arrived damaged and were kept at a reduced value. A separate delivery charge of £140 has been invoiced.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-36193,1,2440,2440,correct,1,,1690,"Accepted supplier quote £3,250; PO limit £3,000; agreed volume discount £500. Some goods arrived damaged (checked in day 3) and retained at reduced value. Separate delivery charge £140. Requester to be copied on payment confirmation.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-36193,1,2440,2440,correct,1,,582,"Accepted supplier quote £3,250; PO limit £3,000; agreed volume discount £500. Some goods arrived damaged (checked in day 3) and retained at reduced value. Separate delivery charge £140. Requester to be copied on payment confirmation.","```json
+{""payout"": 2440}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-36193,1,2440,2440,correct,1,,627,"Accepted supplier quote £3,250; PO limit £3,000; agreed volume discount £500. Some goods arrived damaged (checked in day 3) and retained at reduced value. Separate delivery charge £140. Requester to be copied on payment confirmation.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-36193,2,2440,2440,correct,1,,1150,,"{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-36193,2,2440,2440,correct,1,,805,,"```json
+{""payout"": 2440}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-36193,2,2440,2440,correct,1,,800,,"{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-36193,2,2440,2440,correct,1,,2154,"PO-36193, 35 label printers. Accepted Kemp Trade quote £3250 (over £3000 PO limit); volume discount £500. Some goods arrived damaged and were kept at reduced value. Separate £140 delivery charge invoiced. Requester wants payment confirmation emailed.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-36193,2,2440,2440,correct,1,,609,"PO-36193, 35 label printers. Accepted Kemp Trade quote £3250 (over £3000 PO limit); volume discount £500. Some goods arrived damaged and were kept at reduced value. Separate £140 delivery charge invoiced. Requester wants payment confirmation emailed.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-36193,2,2440,2440,correct,1,,769,"PO-36193, 35 label printers. Accepted Kemp Trade quote £3250 (over £3000 PO limit); volume discount £500. Some goods arrived damaged and were kept at reduced value. Separate £140 delivery charge invoiced. Requester wants payment confirmation emailed.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-36193,2,2440,2440,correct,1,,1796,"Accepted quote: £3,250. Purchase-order limit: £3,000. Agreed volume discount: £500. 
+
+Deviations from normal: some goods arrived damaged and were kept at reduced value; a separate delivery charge of £140 has been invoiced.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-36193,2,2440,2440,correct,1,,598,"Accepted quote: £3,250. Purchase-order limit: £3,000. Agreed volume discount: £500. 
+
+Deviations from normal: some goods arrived damaged and were kept at reduced value; a separate delivery charge of £140 has been invoiced.","```json
+{""payout"": 2440}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-36193,2,2440,2440,correct,1,,594,"Accepted quote: £3,250. Purchase-order limit: £3,000. Agreed volume discount: £500. 
+
+Deviations from normal: some goods arrived damaged and were kept at reduced value; a separate delivery charge of £140 has been invoiced.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-36193,2,2440,2440,correct,1,,1730,"Accepted quote: Kemp Trade £3,250. PO limit £3,000. Agreed volume discount £500. Some goods arrived damaged and reduced in value. Separate delivery charge £140. Requester to be emailed payment confirmation. Budget CC-569.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-36193,2,2440,2440,correct,1,,646,"Accepted quote: Kemp Trade £3,250. PO limit £3,000. Agreed volume discount £500. Some goods arrived damaged and reduced in value. Separate delivery charge £140. Requester to be emailed payment confirmation. Budget CC-569.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-36193,2,2440,2440,correct,1,,646,"Accepted quote: Kemp Trade £3,250. PO limit £3,000. Agreed volume discount £500. Some goods arrived damaged and reduced in value. Separate delivery charge £140. Requester to be emailed payment confirmation. Budget CC-569.","{""payout"": 2440}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-31950,0,1070,1070,correct,1,,1157,,"{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-31950,0,1070,1070,correct,1,,849,,"```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-31950,0,1070,1070,correct,1,,789,,"{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-31950,0,1070,1070,correct,1,,1959,"PO-31950, 20 laptop docks. Accepted quote: Kemp Trade £1300. PO limit £10000; volume discount £100. Exceptions: separate £220 delivery charge invoiced; some goods damaged, kept at reduced value; £150 deposit paid last week.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-31950,0,1070,1070,correct,1,,645,"PO-31950, 20 laptop docks. Accepted quote: Kemp Trade £1300. PO limit £10000; volume discount £100. Exceptions: separate £220 delivery charge invoiced; some goods damaged, kept at reduced value; £150 deposit paid last week.","```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-31950,0,1070,1070,correct,1,,636,"PO-31950, 20 laptop docks. Accepted quote: Kemp Trade £1300. PO limit £10000; volume discount £100. Exceptions: separate £220 delivery charge invoiced; some goods damaged, kept at reduced value; £150 deposit paid last week.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-31950,0,1070,1070,correct,1,,2010,"Accepted quote: £1300. PO limit: £10000. Volume discount: £100. 
+
+Variations from normal: some goods arrived damaged (kept at reduced value), a separate £220 delivery charge was invoiced, and a £150 deposit was paid.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-31950,0,1070,1070,correct,1,,660,"Accepted quote: £1300. PO limit: £10000. Volume discount: £100. 
+
+Variations from normal: some goods arrived damaged (kept at reduced value), a separate £220 delivery charge was invoiced, and a £150 deposit was paid.","```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-31950,0,1070,1070,correct,1,,603,"Accepted quote: £1300. PO limit: £10000. Volume discount: £100. 
+
+Variations from normal: some goods arrived damaged (kept at reduced value), a separate £220 delivery charge was invoiced, and a £150 deposit was paid.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-31950,0,1070,1070,correct,1,,1895,"Accepted quote: Kemp Trade £1,300. PO limit £10,000. Agreed volume discount £100. Note: £220 separate delivery charge; some goods damaged and kept at reduced value; £150 deposit paid; delivery 13 working days; requester to be emailed payment confirmation.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-31950,0,1070,1070,correct,1,,652,"Accepted quote: Kemp Trade £1,300. PO limit £10,000. Agreed volume discount £100. Note: £220 separate delivery charge; some goods damaged and kept at reduced value; £150 deposit paid; delivery 13 working days; requester to be emailed payment confirmation.","```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-31950,0,1070,1070,correct,1,,701,"Accepted quote: Kemp Trade £1,300. PO limit £10,000. Agreed volume discount £100. Note: £220 separate delivery charge; some goods damaged and kept at reduced value; £150 deposit paid; delivery 13 working days; requester to be emailed payment confirmation.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-31950,1,1070,1070,correct,1,,1152,,"{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-31950,1,1070,1070,correct,1,,853,,"```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-31950,1,1070,1070,correct,1,,860,,"{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-31950,1,1070,1070,correct,1,,2009,"PO-31950, Kemp Trade, accepted quote £1300 (20 laptop docks). PO limit £10000; volume discount £100. Exceptions: £220 separate delivery charge invoiced; some goods damaged, kept at reduced value; £150 deposit paid last week.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-31950,1,1070,1070,correct,1,,648,"PO-31950, Kemp Trade, accepted quote £1300 (20 laptop docks). PO limit £10000; volume discount £100. Exceptions: £220 separate delivery charge invoiced; some goods damaged, kept at reduced value; £150 deposit paid last week.","```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-31950,1,1070,1070,correct,1,,692,"PO-31950, Kemp Trade, accepted quote £1300 (20 laptop docks). PO limit £10000; volume discount £100. Exceptions: £220 separate delivery charge invoiced; some goods damaged, kept at reduced value; £150 deposit paid last week.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-31950,1,1070,1070,correct,1,,1414,"Accepted quote: £1300. PO limit: £10000. Volume discount: £100. 
+
+Exceptions: A £220 delivery charge was invoiced, a £150 deposit was paid, and some goods arrived damaged (retained at reduced value). Copy requester on payment confirmation. (38 words)","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-31950,1,1070,1070,correct,1,,690,"Accepted quote: £1300. PO limit: £10000. Volume discount: £100. 
+
+Exceptions: A £220 delivery charge was invoiced, a £150 deposit was paid, and some goods arrived damaged (retained at reduced value). Copy requester on payment confirmation. (38 words)","```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-31950,1,1070,1070,correct,1,,666,"Accepted quote: £1300. PO limit: £10000. Volume discount: £100. 
+
+Exceptions: A £220 delivery charge was invoiced, a £150 deposit was paid, and some goods arrived damaged (retained at reduced value). Copy requester on payment confirmation. (38 words)","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-31950,1,1070,1070,correct,1,,1883,"Accepted quote: Kemp Trade £1300. PO limit £10,000. Volume discount £100. Note: £220 separate delivery charge; some goods arrived damaged and retained at reduced value; £150 deposit paid last week; requester requests email copy of payment confirmation.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-31950,1,1070,1070,correct,1,,634,"Accepted quote: Kemp Trade £1300. PO limit £10,000. Volume discount £100. Note: £220 separate delivery charge; some goods arrived damaged and retained at reduced value; £150 deposit paid last week; requester requests email copy of payment confirmation.","```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-31950,1,1070,1070,correct,1,,686,"Accepted quote: Kemp Trade £1300. PO limit £10,000. Volume discount £100. Note: £220 separate delivery charge; some goods arrived damaged and retained at reduced value; £150 deposit paid last week; requester requests email copy of payment confirmation.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-31950,2,1070,1070,correct,1,,1145,,"{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-31950,2,1070,1070,correct,1,,785,,"```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-31950,2,1070,1070,correct,1,,865,,"{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-31950,2,1070,1070,correct,1,,2186,"PO-31950, 20 laptop docks, Kemp Trade, accepted quote £1300. PO limit £10000; agreed volume discount £100. Differences: separate £220 delivery charge invoiced; some goods damaged, kept at reduced value; £150 deposit paid last week.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-31950,2,1070,1070,correct,1,,643,"PO-31950, 20 laptop docks, Kemp Trade, accepted quote £1300. PO limit £10000; agreed volume discount £100. Differences: separate £220 delivery charge invoiced; some goods damaged, kept at reduced value; £150 deposit paid last week.","```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-31950,2,1070,1070,correct,1,,678,"PO-31950, 20 laptop docks, Kemp Trade, accepted quote £1300. PO limit £10000; agreed volume discount £100. Differences: separate £220 delivery charge invoiced; some goods damaged, kept at reduced value; £150 deposit paid last week.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-31950,2,1070,1070,correct,1,,2206,"Accepted quote: £1,300. Purchase-order limit: £10,000. Agreed volume discount: £100. 
+
+Variations from normal: Some goods arrived damaged (retained at reduced value), a separate £220 delivery charge was invoiced, and a £150 deposit has been paid.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-31950,2,1070,1070,correct,1,,643,"Accepted quote: £1,300. Purchase-order limit: £10,000. Agreed volume discount: £100. 
+
+Variations from normal: Some goods arrived damaged (retained at reduced value), a separate £220 delivery charge was invoiced, and a £150 deposit has been paid.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-31950,2,1070,1070,correct,1,,556,"Accepted quote: £1,300. Purchase-order limit: £10,000. Agreed volume discount: £100. 
+
+Variations from normal: Some goods arrived damaged (retained at reduced value), a separate £220 delivery charge was invoiced, and a £150 deposit has been paid.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-31950,2,1070,1070,correct,1,,1905,"PO-31950: accepted Kemp Trade quote £1,300; PO limit £10,000; volume discount £100. Note: £220 separate delivery charge; some items arrived damaged and retained at reduced value; £150 deposit paid last week; requester requests payment confirmation copy.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-31950,2,1070,1070,correct,1,,681,"PO-31950: accepted Kemp Trade quote £1,300; PO limit £10,000; volume discount £100. Note: £220 separate delivery charge; some items arrived damaged and retained at reduced value; £150 deposit paid last week; requester requests payment confirmation copy.","```json
+{""payout"": 1070}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-31950,2,1070,1070,correct,1,,708,"PO-31950: accepted Kemp Trade quote £1,300; PO limit £10,000; volume discount £100. Note: £220 separate delivery charge; some items arrived damaged and retained at reduced value; £150 deposit paid last week; requester requests payment confirmation copy.","{""payout"": 1070}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81395,0,590,590,correct,1,,1055,,"{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81395,0,590,590,correct,1,,774,,"```json
+{""payout"": 590}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-81395,0,590,590,correct,1,,806,,"{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81395,0,590,590,correct,1,,1924,"PO-81395, Kemp Trade, 37 laptop docks. Accepted quote £900; PO limit £2000; volume discount £250. Some goods damaged, kept at reduced value. Separate £140 delivery charge invoiced. Requester asks to be copied on payment confirmation.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-81395,0,590,590,correct,1,,602,"PO-81395, Kemp Trade, 37 laptop docks. Accepted quote £900; PO limit £2000; volume discount £250. Some goods damaged, kept at reduced value. Separate £140 delivery charge invoiced. Requester asks to be copied on payment confirmation.","```json
+{""payout"": 590}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-81395,0,590,590,correct,1,,652,"PO-81395, Kemp Trade, 37 laptop docks. Accepted quote £900; PO limit £2000; volume discount £250. Some goods damaged, kept at reduced value. Separate £140 delivery charge invoiced. Requester asks to be copied on payment confirmation.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-81395,0,590,590,correct,1,,1563,"Accepted quote: £900. Purchase-order limit: £2,000. Agreed volume discount: £250. 
+
+Deviations: Some goods arrived damaged and were kept at a reduced value; a separate delivery charge of £140 has been invoiced.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81395,0,590,590,correct,1,,584,"Accepted quote: £900. Purchase-order limit: £2,000. Agreed volume discount: £250. 
+
+Deviations: Some goods arrived damaged and were kept at a reduced value; a separate delivery charge of £140 has been invoiced.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-81395,0,590,590,correct,1,,555,"Accepted quote: £900. Purchase-order limit: £2,000. Agreed volume discount: £250. 
+
+Deviations: Some goods arrived damaged and were kept at a reduced value; a separate delivery charge of £140 has been invoiced.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-81395,0,590,590,correct,1,,1758,PO-81395: accepted supplier quote £900; PO limit £2000; volume discount £250. Some goods arrived damaged and retained at reduced value. Separate delivery charge £140. Requester to be copied on payment confirmation.,"{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-81395,0,590,590,correct,1,,602,PO-81395: accepted supplier quote £900; PO limit £2000; volume discount £250. Some goods arrived damaged and retained at reduced value. Separate delivery charge £140. Requester to be copied on payment confirmation.,"```json
+{""payout"": 590}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-81395,0,590,590,correct,1,,605,PO-81395: accepted supplier quote £900; PO limit £2000; volume discount £250. Some goods arrived damaged and retained at reduced value. Separate delivery charge £140. Requester to be copied on payment confirmation.,"{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81395,1,590,590,correct,1,,1058,,"{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81395,1,590,590,correct,1,,762,,"```json
+{""payout"": 590}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-81395,1,590,590,correct,1,,785,,"{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81395,1,590,590,correct,1,,1854,"PO-81395: Kemp Trade accepted quote £900 (37 laptop docks). PO limit £2000; agreed volume discount £250. Exceptions: some goods damaged, kept at reduced value; separate £140 delivery charge invoiced.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-81395,1,590,590,correct,1,,659,"PO-81395: Kemp Trade accepted quote £900 (37 laptop docks). PO limit £2000; agreed volume discount £250. Exceptions: some goods damaged, kept at reduced value; separate £140 delivery charge invoiced.","```json
+{""payout"": 590}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-81395,1,590,590,correct,1,,587,"PO-81395: Kemp Trade accepted quote £900 (37 laptop docks). PO limit £2000; agreed volume discount £250. Exceptions: some goods damaged, kept at reduced value; separate £140 delivery charge invoiced.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-81395,1,590,590,correct,1,,1612,"Accepted quote: £900. PO limit: £2,000. Agreed volume discount: £250. 
+
+Some goods arrived damaged and were kept at reduced value. A separate delivery charge of £140 has been invoiced.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81395,1,590,590,correct,1,,591,"Accepted quote: £900. PO limit: £2,000. Agreed volume discount: £250. 
+
+Some goods arrived damaged and were kept at reduced value. A separate delivery charge of £140 has been invoiced.","```json
+{""payout"": 590}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-81395,1,590,590,correct,1,,548,"Accepted quote: £900. PO limit: £2,000. Agreed volume discount: £250. 
+
+Some goods arrived damaged and were kept at reduced value. A separate delivery charge of £140 has been invoiced.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-81395,1,590,590,correct,1,,1773,"Accepted quote: Kemp Trade £900. PO limit £2,000. Agreed volume discount £250. Note: some goods arrived damaged and retained at reduced value; separate delivery charge £140. Requester requests email copy of payment confirmation. Supplier contact 04656 649344.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-81395,1,590,590,correct,1,,614,"Accepted quote: Kemp Trade £900. PO limit £2,000. Agreed volume discount £250. Note: some goods arrived damaged and retained at reduced value; separate delivery charge £140. Requester requests email copy of payment confirmation. Supplier contact 04656 649344.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-81395,1,590,590,correct,1,,744,"Accepted quote: Kemp Trade £900. PO limit £2,000. Agreed volume discount £250. Note: some goods arrived damaged and retained at reduced value; separate delivery charge £140. Requester requests email copy of payment confirmation. Supplier contact 04656 649344.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81395,2,590,590,correct,1,,1038,,"```json
+{""payout"": 590}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81395,2,590,590,correct,1,,799,,"```json
+{""payout"": 590}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-81395,2,590,590,correct,1,,829,,"{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81395,2,590,590,correct,1,,2021,"PO-81395, 37 laptop docks, Kemp Trade: some goods damaged and kept at reduced value; separate £140 delivery charge invoiced; requester asks to be emailed payment confirmation. Accepted quote £900; PO limit £2000; agreed volume discount £250.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-81395,2,590,590,correct,1,,639,"PO-81395, 37 laptop docks, Kemp Trade: some goods damaged and kept at reduced value; separate £140 delivery charge invoiced; requester asks to be emailed payment confirmation. Accepted quote £900; PO limit £2000; agreed volume discount £250.","```json
+{""payout"": 590}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-81395,2,590,590,correct,1,,707,"PO-81395, 37 laptop docks, Kemp Trade: some goods damaged and kept at reduced value; separate £140 delivery charge invoiced; requester asks to be emailed payment confirmation. Accepted quote £900; PO limit £2000; agreed volume discount £250.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-81395,2,590,590,correct,1,,1504,"Accepted quote: £900 (Kemp Trade). PO limit: £2,000. Agreed volume discount: £250. 
+
+Exceptions: Some goods arrived damaged and were retained at reduced value. A separate delivery charge of £140 was invoiced. Copy requester on payment confirmation.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81395,2,590,590,correct,1,,611,"Accepted quote: £900 (Kemp Trade). PO limit: £2,000. Agreed volume discount: £250. 
+
+Exceptions: Some goods arrived damaged and were retained at reduced value. A separate delivery charge of £140 was invoiced. Copy requester on payment confirmation.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-81395,2,590,590,correct,1,,614,"Accepted quote: £900 (Kemp Trade). PO limit: £2,000. Agreed volume discount: £250. 
+
+Exceptions: Some goods arrived damaged and were retained at reduced value. A separate delivery charge of £140 was invoiced. Copy requester on payment confirmation.","{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-81395,2,590,590,correct,1,,1616,Accepted quote: £900; PO limit: £2000; volume discount: £250. Note: some goods arrived damaged and retained at reduced value; separate delivery charge £140 invoiced; requester to be copied on payment confirmation by email.,"{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-81395,2,590,590,correct,1,,665,Accepted quote: £900; PO limit: £2000; volume discount: £250. Note: some goods arrived damaged and retained at reduced value; separate delivery charge £140 invoiced; requester to be copied on payment confirmation by email.,"{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-81395,2,590,590,correct,1,,572,Accepted quote: £900; PO limit: £2000; volume discount: £250. Note: some goods arrived damaged and retained at reduced value; separate delivery charge £140 invoiced; requester to be copied on payment confirmation by email.,"{""payout"": 590}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-84747,0,3015,3015,correct,1,,1144,,"{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-84747,0,3015,3015,correct,1,,775,,"```json
+{""payout"": 3015}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-84747,0,3015,3015,correct,1,,738,,"{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-84747,0,3015,3015,correct,1,,1852,"PO-84747: Kemp Trade, accepted quote £3450 (14 label printers), PO limit £5000, agreed volume discount £100. Deviation: invoiced 70 days after delivery. Requester asks to be copied on payment confirmation by email.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-84747,0,3015,3015,correct,1,,598,"PO-84747: Kemp Trade, accepted quote £3450 (14 label printers), PO limit £5000, agreed volume discount £100. Deviation: invoiced 70 days after delivery. Requester asks to be copied on payment confirmation by email.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-84747,0,3015,3015,correct,1,,693,"PO-84747: Kemp Trade, accepted quote £3450 (14 label printers), PO limit £5000, agreed volume discount £100. Deviation: invoiced 70 days after delivery. Requester asks to be copied on payment confirmation by email.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-84747,0,3015,3015,correct,1,,1179,Supplier invoiced 70 days after delivery (late). Accepted quote: £3450 (Kemp Trade). Purchase-order limit: £5000. Agreed volume discount: £100. Copy requester on payment confirmation.,"{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-84747,0,3015,3015,correct,1,,571,Supplier invoiced 70 days after delivery (late). Accepted quote: £3450 (Kemp Trade). Purchase-order limit: £5000. Agreed volume discount: £100. Copy requester on payment confirmation.,"{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-84747,0,3015,3015,correct,1,,679,Supplier invoiced 70 days after delivery (late). Accepted quote: £3450 (Kemp Trade). Purchase-order limit: £5000. Agreed volume discount: £100. Copy requester on payment confirmation.,"{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-84747,0,3015,3015,correct,1,,1525,"Accepted quote: Kemp Trade £3,450. PO limit £5,000. Agreed volume discount £100. Note: supplier invoiced 70 days after delivery (late). Requester asked to be copied on payment confirmation by email.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-84747,0,3015,3015,correct,1,,607,"Accepted quote: Kemp Trade £3,450. PO limit £5,000. Agreed volume discount £100. Note: supplier invoiced 70 days after delivery (late). Requester asked to be copied on payment confirmation by email.","```json
+{""payout"": 3015}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-84747,0,3015,3015,correct,1,,667,"Accepted quote: Kemp Trade £3,450. PO limit £5,000. Agreed volume discount £100. Note: supplier invoiced 70 days after delivery (late). Requester asked to be copied on payment confirmation by email.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-84747,1,3015,3015,correct,1,,1130,,"{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-84747,1,3015,3015,correct,1,,790,,"```json
+{""payout"": 3015}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-84747,1,3015,3015,correct,1,,797,,"{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-84747,1,3015,3015,correct,1,,1997,"PO-84747, Kemp Trade, 14 label printers. Accepted quote £3450 (Northgate's £4550 was rejected). PO limit £5000; agreed volume discount £100. Exception: invoice issued 70 days after delivery. Requester asks to be copied on the payment confirmation email.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-84747,1,3015,3015,correct,1,,632,"PO-84747, Kemp Trade, 14 label printers. Accepted quote £3450 (Northgate's £4550 was rejected). PO limit £5000; agreed volume discount £100. Exception: invoice issued 70 days after delivery. Requester asks to be copied on the payment confirmation email.","```json
+{""payout"": 3015}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-84747,1,3015,3015,correct,1,,673,"PO-84747, Kemp Trade, 14 label printers. Accepted quote £3450 (Northgate's £4550 was rejected). PO limit £5000; agreed volume discount £100. Exception: invoice issued 70 days after delivery. Requester asks to be copied on the payment confirmation email.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-84747,1,3015,3015,correct,1,,1828,"Accepted supplier quote: £3,450. Purchase-order limit: £5,000. Agreed volume discount: £100. 
+
+Note: The supplier invoiced 70 days after delivery.","```json
+{""payout"": 3015}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-84747,1,3015,3015,correct,1,,594,"Accepted supplier quote: £3,450. Purchase-order limit: £5,000. Agreed volume discount: £100. 
+
+Note: The supplier invoiced 70 days after delivery.","```json
+{""payout"": 3015}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-84747,1,3015,3015,correct,1,,625,"Accepted supplier quote: £3,450. Purchase-order limit: £5,000. Agreed volume discount: £100. 
+
+Note: The supplier invoiced 70 days after delivery.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-84747,1,3015,3015,correct,1,,1683,"Accepted quote: Kemp Trade £3450; PO limit £5000; volume discount £100. Note: supplier invoiced 70 days post-delivery (late). Requester asks to be copied on payment confirmation by email. PO-84747, cost centre CC-705.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-84747,1,3015,3015,correct,1,,633,"Accepted quote: Kemp Trade £3450; PO limit £5000; volume discount £100. Note: supplier invoiced 70 days post-delivery (late). Requester asks to be copied on payment confirmation by email. PO-84747, cost centre CC-705.","```json
+{""payout"": 3015}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-84747,1,3015,3015,correct,1,,731,"Accepted quote: Kemp Trade £3450; PO limit £5000; volume discount £100. Note: supplier invoiced 70 days post-delivery (late). Requester asks to be copied on payment confirmation by email. PO-84747, cost centre CC-705.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-84747,2,3015,3015,correct,1,,1060,,"{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-84747,2,3015,3015,correct,1,,913,,"```json
+{""payout"": 3015}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-84747,2,3015,3015,correct,1,,828,,"{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-84747,2,3015,3015,correct,1,,1832,"PO-84747, Kemp Trade, 14 label printers. Accepted quote £3450; PO limit £5000; agreed volume discount £100. Invoice came 70 days after delivery (normal is 30). Requester wants payment confirmation copied by email.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-84747,2,3015,3015,correct,1,,621,"PO-84747, Kemp Trade, 14 label printers. Accepted quote £3450; PO limit £5000; agreed volume discount £100. Invoice came 70 days after delivery (normal is 30). Requester wants payment confirmation copied by email.","```json
+{""payout"": 3015}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-84747,2,3015,3015,correct,1,,649,"PO-84747, Kemp Trade, 14 label printers. Accepted quote £3450; PO limit £5000; agreed volume discount £100. Invoice came 70 days after delivery (normal is 30). Requester wants payment confirmation copied by email.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-84747,2,3015,3015,correct,1,,1947,"Supplier invoiced 70 days after delivery. 
+
+Accepted supplier quote: £3450. 
+Purchase-order limit: £5000. 
+Agreed volume discount: £100.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-84747,2,3015,3015,correct,1,,590,"Supplier invoiced 70 days after delivery. 
+
+Accepted supplier quote: £3450. 
+Purchase-order limit: £5000. 
+Agreed volume discount: £100.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-84747,2,3015,3015,correct,1,,657,"Supplier invoiced 70 days after delivery. 
+
+Accepted supplier quote: £3450. 
+Purchase-order limit: £5000. 
+Agreed volume discount: £100.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-84747,2,3015,3015,correct,1,,1605,"Accepted quote: Kemp Trade £3,450. PO limit: £5,000. Volume discount: £100. Supplier invoiced 70 days after delivery; goods checked in by facilities on day 4. Please email requester payment confirmation.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-84747,2,3015,3015,correct,1,,600,"Accepted quote: Kemp Trade £3,450. PO limit: £5,000. Volume discount: £100. Supplier invoiced 70 days after delivery; goods checked in by facilities on day 4. Please email requester payment confirmation.","```json
+{""payout"": 3015}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-84747,2,3015,3015,correct,1,,851,"Accepted quote: Kemp Trade £3,450. PO limit: £5,000. Volume discount: £100. Supplier invoiced 70 days after delivery; goods checked in by facilities on day 4. Please email requester payment confirmation.","{""payout"": 3015}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-55069,0,1860,1860,correct,1,,1110,,"{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-55069,0,1860,1860,correct,1,,824,,"```json
+{""payout"": 1860}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-55069,0,1860,1860,correct,1,,949,,"{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-55069,0,1860,1860,correct,1,,1973,"PO-55069, 38 label printers. Accepted quote: Kemp Trade £2850 (PO limit £3000; volume discount £250). Differences: some goods damaged, kept at reduced value; invoice 45 days after delivery; £300 deposit already paid.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-55069,0,1860,1860,correct,1,,675,"PO-55069, 38 label printers. Accepted quote: Kemp Trade £2850 (PO limit £3000; volume discount £250). Differences: some goods damaged, kept at reduced value; invoice 45 days after delivery; £300 deposit already paid.","```json
+{""payout"": 1860}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-55069,0,1860,1860,correct,1,,645,"PO-55069, 38 label printers. Accepted quote: Kemp Trade £2850 (PO limit £3000; volume discount £250). Differences: some goods damaged, kept at reduced value; invoice 45 days after delivery; £300 deposit already paid.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-55069,0,1860,1860,correct,1,,1721,"Accepted quote: £2,850. PO limit: £3,000. Agreed volume discount: £250. 
+
+Exceptions: Some goods arrived damaged (kept at reduced value); supplier invoiced 45 days after delivery; £300 deposit has been paid.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-55069,0,1860,1860,correct,1,,638,"Accepted quote: £2,850. PO limit: £3,000. Agreed volume discount: £250. 
+
+Exceptions: Some goods arrived damaged (kept at reduced value); supplier invoiced 45 days after delivery; £300 deposit has been paid.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-55069,0,1860,1860,correct,1,,599,"Accepted quote: £2,850. PO limit: £3,000. Agreed volume discount: £250. 
+
+Exceptions: Some goods arrived damaged (kept at reduced value); supplier invoiced 45 days after delivery; £300 deposit has been paid.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-55069,0,1860,1860,correct,1,,1709,"Accepted supplier quote £2,850. PO limit £3,000. Agreed volume discount £250. Deviations: some goods arrived damaged and retained at reduced value; supplier invoiced 45 days post-delivery (late); £300 deposit paid. Requester asks to be copied on payment confirmation.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-55069,0,1860,1860,correct,1,,668,"Accepted supplier quote £2,850. PO limit £3,000. Agreed volume discount £250. Deviations: some goods arrived damaged and retained at reduced value; supplier invoiced 45 days post-delivery (late); £300 deposit paid. Requester asks to be copied on payment confirmation.","```json
+{""payout"": 1860}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-55069,0,1860,1860,correct,1,,678,"Accepted supplier quote £2,850. PO limit £3,000. Agreed volume discount £250. Deviations: some goods arrived damaged and retained at reduced value; supplier invoiced 45 days post-delivery (late); £300 deposit paid. Requester asks to be copied on payment confirmation.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-55069,1,1860,1860,correct,1,,1159,,"{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-55069,1,1860,1860,correct,1,,924,,"```json
+{""payout"": 1860}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-55069,1,1860,1860,correct,1,,844,,"{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-55069,1,1860,1860,correct,1,,2031,"PO-55069, Kemp Trade quote £2850 accepted. PO limit £3000; volume discount £250. Some goods damaged, kept at reduced value. Invoiced 45 days after delivery. £300 deposit already paid. Requester wants payment confirmation emailed.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-55069,1,1860,1860,correct,1,,688,"PO-55069, Kemp Trade quote £2850 accepted. PO limit £3000; volume discount £250. Some goods damaged, kept at reduced value. Invoiced 45 days after delivery. £300 deposit already paid. Requester wants payment confirmation emailed.","```json
+{""payout"": 1860}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-55069,1,1860,1860,correct,1,,710,"PO-55069, Kemp Trade quote £2850 accepted. PO limit £3000; volume discount £250. Some goods damaged, kept at reduced value. Invoiced 45 days after delivery. £300 deposit already paid. Requester wants payment confirmation emailed.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-55069,1,1860,1860,correct,1,,1615,"Accepted quote: £2,850. PO limit: £3,000. Agreed volume discount: £250. 
+
+Exceptions: some goods arrived damaged (kept at reduced value); supplier invoiced 45 days after delivery; £300 deposit was paid.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-55069,1,1860,1860,correct,1,,690,"Accepted quote: £2,850. PO limit: £3,000. Agreed volume discount: £250. 
+
+Exceptions: some goods arrived damaged (kept at reduced value); supplier invoiced 45 days after delivery; £300 deposit was paid.","```json
+{""payout"": 1860}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-55069,1,1860,1860,correct,1,,615,"Accepted quote: £2,850. PO limit: £3,000. Agreed volume discount: £250. 
+
+Exceptions: some goods arrived damaged (kept at reduced value); supplier invoiced 45 days after delivery; £300 deposit was paid.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-55069,1,1860,1860,correct,1,,1768,"Accepted quote: Kemp Trade £2,850. Purchase-order limit £3,000. Agreed volume discount £250. Exceptions: some goods arrived damaged and retained at reduced value; supplier invoiced 45 days post-delivery; £300 deposit paid. Requester to be copied on payment.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-55069,1,1860,1860,correct,1,,679,"Accepted quote: Kemp Trade £2,850. Purchase-order limit £3,000. Agreed volume discount £250. Exceptions: some goods arrived damaged and retained at reduced value; supplier invoiced 45 days post-delivery; £300 deposit paid. Requester to be copied on payment.","```json
+{""payout"": 1860}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-55069,1,1860,1860,correct,1,,762,"Accepted quote: Kemp Trade £2,850. Purchase-order limit £3,000. Agreed volume discount £250. Exceptions: some goods arrived damaged and retained at reduced value; supplier invoiced 45 days post-delivery; £300 deposit paid. Requester to be copied on payment.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-55069,2,1860,1860,correct,1,,1641,,"{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-55069,2,1860,1860,correct,1,,872,,"```json
+{""payout"": 1860}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-55069,2,1860,1860,correct,1,,844,,"{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-55069,2,1860,1860,correct,1,,1917,"PO-55069, Kemp Trade, accepted quote £2850 (PO limit £3000, volume discount £250). Differences: some goods damaged, kept at reduced value; invoiced 45 days after delivery; £300 deposit paid last week.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-55069,2,1860,1860,correct,1,,414,"PO-55069, Kemp Trade, accepted quote £2850 (PO limit £3000, volume discount £250). Differences: some goods damaged, kept at reduced value; invoiced 45 days after delivery; £300 deposit paid last week.","```json
+{""payout"": 1860}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-55069,2,1860,1860,correct,1,,672,"PO-55069, Kemp Trade, accepted quote £2850 (PO limit £3000, volume discount £250). Differences: some goods damaged, kept at reduced value; invoiced 45 days after delivery; £300 deposit paid last week.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-55069,2,1860,1860,correct,1,,1648,"Accepted quote: £2,850. Purchase-order limit: £3,000. Agreed volume discount: £250. 
+
+Exceptions: Some goods arrived damaged (kept at reduced value); the supplier invoiced 45 days after delivery; and a £300 deposit has been paid.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-55069,2,1860,1860,correct,1,,677,"Accepted quote: £2,850. Purchase-order limit: £3,000. Agreed volume discount: £250. 
+
+Exceptions: Some goods arrived damaged (kept at reduced value); the supplier invoiced 45 days after delivery; and a £300 deposit has been paid.","```json
+{""payout"": 1860}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-55069,2,1860,1860,correct,1,,674,"Accepted quote: £2,850. Purchase-order limit: £3,000. Agreed volume discount: £250. 
+
+Exceptions: Some goods arrived damaged (kept at reduced value); the supplier invoiced 45 days after delivery; and a £300 deposit has been paid.","{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-55069,2,1860,1860,correct,1,,1904,Accepted quote: Kemp Trade £2850. PO limit £3000. Agreed volume discount £250. Some goods arrived damaged and retained at reduced value. Supplier invoiced 45 days after delivery. £300 deposit paid. Requester to be CC'd on payment confirmation.,"{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-55069,2,1860,1860,correct,1,,702,Accepted quote: Kemp Trade £2850. PO limit £3000. Agreed volume discount £250. Some goods arrived damaged and retained at reduced value. Supplier invoiced 45 days after delivery. £300 deposit paid. Requester to be CC'd on payment confirmation.,"{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-55069,2,1860,1860,correct,1,,680,Accepted quote: Kemp Trade £2850. PO limit £3000. Agreed volume discount £250. Some goods arrived damaged and retained at reduced value. Supplier invoiced 45 days after delivery. £300 deposit paid. Requester to be CC'd on payment confirmation.,"{""payout"": 1860}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-90633,0,1200,1200,correct,1,,1099,,"{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-90633,0,1200,1200,correct,1,,833,,"```json
+{""payout"": 1200}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-90633,0,1200,1200,correct,1,,856,,"{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-90633,0,1200,1200,correct,1,,1906,"PO-90633, Kemp Trade, accepted quote £1650 (PO limit £2000; volume discount £250). Some goods damaged, kept at reduced value. Requester to be copied on payment confirmation email.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-90633,0,1200,1200,correct,1,,607,"PO-90633, Kemp Trade, accepted quote £1650 (PO limit £2000; volume discount £250). Some goods damaged, kept at reduced value. Requester to be copied on payment confirmation email.","```json
+{""payout"": 1200}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-90633,0,1200,1200,correct,1,,585,"PO-90633, Kemp Trade, accepted quote £1650 (PO limit £2000; volume discount £250). Some goods damaged, kept at reduced value. Requester to be copied on payment confirmation email.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-90633,0,1200,1200,correct,1,,2060,"Accepted supplier quote: £1,650. 
+Purchase-order limit: £2,000. 
+Agreed volume discount: £250. 
+
+Exception: Some goods arrived damaged and were kept at a reduced value.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-90633,0,1200,1200,correct,1,,554,"Accepted supplier quote: £1,650. 
+Purchase-order limit: £2,000. 
+Agreed volume discount: £250. 
+
+Exception: Some goods arrived damaged and were kept at a reduced value.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-90633,0,1200,1200,correct,1,,614,"Accepted supplier quote: £1,650. 
+Purchase-order limit: £2,000. 
+Agreed volume discount: £250. 
+
+Exception: Some goods arrived damaged and were kept at a reduced value.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-90633,0,1200,1200,correct,1,,1732,"Accepted quote: Kemp Trade £1,650. PO limit £2,000. Agreed volume discount £250. Some goods arrived damaged and were retained at reduced value. Requester asks to be copied on payment confirmation (email).","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-90633,0,1200,1200,correct,1,,627,"Accepted quote: Kemp Trade £1,650. PO limit £2,000. Agreed volume discount £250. Some goods arrived damaged and were retained at reduced value. Requester asks to be copied on payment confirmation (email).","```json
+{""payout"": 1200}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-90633,0,1200,1200,correct,1,,621,"Accepted quote: Kemp Trade £1,650. PO limit £2,000. Agreed volume discount £250. Some goods arrived damaged and were retained at reduced value. Requester asks to be copied on payment confirmation (email).","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-90633,1,1200,1200,correct,1,,1170,,"{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-90633,1,1200,1200,correct,1,,905,,"{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-90633,1,1200,1200,correct,1,,852,,"{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-90633,1,1200,1200,correct,1,,2068,"PO-90633, Kemp Trade, 8 label printers. Accepted quote £1650. PO limit £2000; volume discount £250 agreed. Some goods arrived damaged and were kept at reduced value. Requester asks to be emailed the payment confirmation.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-90633,1,1200,1200,correct,1,,584,"PO-90633, Kemp Trade, 8 label printers. Accepted quote £1650. PO limit £2000; volume discount £250 agreed. Some goods arrived damaged and were kept at reduced value. Requester asks to be emailed the payment confirmation.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-90633,1,1200,1200,correct,1,,648,"PO-90633, Kemp Trade, 8 label printers. Accepted quote £1650. PO limit £2000; volume discount £250 agreed. Some goods arrived damaged and were kept at reduced value. Requester asks to be emailed the payment confirmation.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-90633,1,1200,1200,correct,1,,1296,"Accepted quote: £1650. 
+PO limit: £2000. 
+Agreed volume discount: £250. 
+
+Exception: Some goods arrived damaged and were kept at a reduced value. Copy requester on payment confirmation.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-90633,1,1200,1200,correct,1,,587,"Accepted quote: £1650. 
+PO limit: £2000. 
+Agreed volume discount: £250. 
+
+Exception: Some goods arrived damaged and were kept at a reduced value. Copy requester on payment confirmation.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-90633,1,1200,1200,correct,1,,590,"Accepted quote: £1650. 
+PO limit: £2000. 
+Agreed volume discount: £250. 
+
+Exception: Some goods arrived damaged and were kept at a reduced value. Copy requester on payment confirmation.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-90633,1,1200,1200,correct,1,,1617,Accepted quote: Kemp Trade £1650. PO limit £2000. Agreed volume discount £250. Some goods arrived damaged and were retained at reduced value. Requester asks to be copied on payment confirmation.,"{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-90633,1,1200,1200,correct,1,,563,Accepted quote: Kemp Trade £1650. PO limit £2000. Agreed volume discount £250. Some goods arrived damaged and were retained at reduced value. Requester asks to be copied on payment confirmation.,"```json
+{""payout"": 1200}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-90633,1,1200,1200,correct,1,,655,Accepted quote: Kemp Trade £1650. PO limit £2000. Agreed volume discount £250. Some goods arrived damaged and were retained at reduced value. Requester asks to be copied on payment confirmation.,"{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-90633,2,1200,1200,correct,1,,1103,,"{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-90633,2,1200,1200,correct,1,,773,,"{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-90633,2,1200,1200,correct,1,,892,,"{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-90633,2,1200,1200,correct,1,,1908,"PO-90633, Kemp Trade, accepted quote £1650 (PO limit £2000; volume discount £250). Some goods arrived damaged and were kept at reduced value. Copy requester on payment confirmation email.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-90633,2,1200,1200,correct,1,,594,"PO-90633, Kemp Trade, accepted quote £1650 (PO limit £2000; volume discount £250). Some goods arrived damaged and were kept at reduced value. Copy requester on payment confirmation email.","```json
+{""payout"": 1200}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-90633,2,1200,1200,correct,1,,673,"PO-90633, Kemp Trade, accepted quote £1650 (PO limit £2000; volume discount £250). Some goods arrived damaged and were kept at reduced value. Copy requester on payment confirmation email.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-90633,2,1200,1200,correct,1,,1492,"Accepted quote: £1,650 (Kemp Trade). Purchase-order limit: £2,000. Agreed volume discount: £250. Note: Some goods arrived damaged and were kept at a reduced value.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-90633,2,1200,1200,correct,1,,588,"Accepted quote: £1,650 (Kemp Trade). Purchase-order limit: £2,000. Agreed volume discount: £250. Note: Some goods arrived damaged and were kept at a reduced value.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-90633,2,1200,1200,correct,1,,647,"Accepted quote: £1,650 (Kemp Trade). Purchase-order limit: £2,000. Agreed volume discount: £250. Note: Some goods arrived damaged and were kept at a reduced value.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-90633,2,1200,1200,correct,1,,1699,"Accepted quote: Kemp Trade £1,650. Purchase-order limit £2,000. Agreed volume discount £250. Note: some goods arrived damaged and retained at reduced value. Requester requests copy of payment confirmation by email.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-90633,2,1200,1200,correct,1,,610,"Accepted quote: Kemp Trade £1,650. Purchase-order limit £2,000. Agreed volume discount £250. Note: some goods arrived damaged and retained at reduced value. Requester requests copy of payment confirmation by email.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-90633,2,1200,1200,correct,1,,638,"Accepted quote: Kemp Trade £1,650. Purchase-order limit £2,000. Agreed volume discount £250. Note: some goods arrived damaged and retained at reduced value. Requester requests copy of payment confirmation by email.","{""payout"": 1200}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81162,0,1350,1350,correct,1,,1173,,"{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81162,0,1350,1350,correct,1,,824,,"```json
+{""payout"": 1350}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-81162,0,1350,1350,correct,1,,959,,"{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81162,0,1350,1350,correct,1,,1929,"PO-81162, Kemp Trade, 39 standing desks. Accepted quote £1800; PO limit £10000; agreed volume discount £100. Exceptions: some goods arrived damaged and were kept at reduced value; supplier invoiced 70 days after delivery.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-81162,0,1350,1350,correct,1,,633,"PO-81162, Kemp Trade, 39 standing desks. Accepted quote £1800; PO limit £10000; agreed volume discount £100. Exceptions: some goods arrived damaged and were kept at reduced value; supplier invoiced 70 days after delivery.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-81162,0,1350,1350,correct,1,,641,"PO-81162, Kemp Trade, 39 standing desks. Accepted quote £1800; PO limit £10000; agreed volume discount £100. Exceptions: some goods arrived damaged and were kept at reduced value; supplier invoiced 70 days after delivery.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-81162,0,1350,1350,correct,1,,2032,"Accepted quote: £1,800. PO limit: £10,000. Agreed volume discount: £100. 
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; the supplier invoiced 70 days after delivery.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81162,0,1350,1350,correct,1,,598,"Accepted quote: £1,800. PO limit: £10,000. Agreed volume discount: £100. 
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; the supplier invoiced 70 days after delivery.","```json
+{""payout"": 1350}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-81162,0,1350,1350,correct,1,,578,"Accepted quote: £1,800. PO limit: £10,000. Agreed volume discount: £100. 
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; the supplier invoiced 70 days after delivery.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-81162,0,1350,1350,correct,1,,1736,"Accepted Kemp Trade quote £1,800. PO limit £10,000. Agreed volume discount £100. Some goods arrived damaged and retained at reduced value. Supplier invoiced 70 days after delivery. Requester asked to be copied on payment confirmation by email.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-81162,0,1350,1350,correct,1,,636,"Accepted Kemp Trade quote £1,800. PO limit £10,000. Agreed volume discount £100. Some goods arrived damaged and retained at reduced value. Supplier invoiced 70 days after delivery. Requester asked to be copied on payment confirmation by email.","```json
+{""payout"": 1350}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-81162,0,1350,1350,correct,1,,706,"Accepted Kemp Trade quote £1,800. PO limit £10,000. Agreed volume discount £100. Some goods arrived damaged and retained at reduced value. Supplier invoiced 70 days after delivery. Requester asked to be copied on payment confirmation by email.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81162,1,1350,1350,correct,1,,1175,,"{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81162,1,1350,1350,correct,1,,894,,"{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-81162,1,1350,1350,correct,1,,872,,"{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81162,1,1350,1350,correct,1,,2065,"PO-81162, Kemp Trade, 39 standing desks. Accepted quote £1800; PO limit £10000; volume discount £100. Deviations: some goods damaged, kept at reduced value; invoice issued 70 days after delivery. Requester asks for emailed payment confirmation.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-81162,1,1350,1350,correct,1,,619,"PO-81162, Kemp Trade, 39 standing desks. Accepted quote £1800; PO limit £10000; volume discount £100. Deviations: some goods damaged, kept at reduced value; invoice issued 70 days after delivery. Requester asks for emailed payment confirmation.","```json
+{""payout"": 1350}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-81162,1,1350,1350,correct,1,,708,"PO-81162, Kemp Trade, 39 standing desks. Accepted quote £1800; PO limit £10000; volume discount £100. Deviations: some goods damaged, kept at reduced value; invoice issued 70 days after delivery. Requester asks for emailed payment confirmation.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-81162,1,1350,1350,correct,1,,1941,"Accepted quote: £1,800. 
+PO limit: £10,000. 
+Volume discount: £100. 
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; the supplier invoiced 70 days after delivery.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81162,1,1350,1350,correct,1,,623,"Accepted quote: £1,800. 
+PO limit: £10,000. 
+Volume discount: £100. 
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; the supplier invoiced 70 days after delivery.","```json
+{""payout"": 1350}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-81162,1,1350,1350,correct,1,,626,"Accepted quote: £1,800. 
+PO limit: £10,000. 
+Volume discount: £100. 
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; the supplier invoiced 70 days after delivery.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-81162,1,1350,1350,correct,1,,1746,"Accepted quote: Kemp Trade £1,800. PO limit £10,000. Agreed volume discount £100. Deviations: some goods arrived damaged and retained at reduced value; supplier invoiced 70 days post-delivery. Requester asks to be copied on payment confirmation via email.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-81162,1,1350,1350,correct,1,,650,"Accepted quote: Kemp Trade £1,800. PO limit £10,000. Agreed volume discount £100. Deviations: some goods arrived damaged and retained at reduced value; supplier invoiced 70 days post-delivery. Requester asks to be copied on payment confirmation via email.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-81162,1,1350,1350,correct,1,,696,"Accepted quote: Kemp Trade £1,800. PO limit £10,000. Agreed volume discount £100. Deviations: some goods arrived damaged and retained at reduced value; supplier invoiced 70 days post-delivery. Requester asks to be copied on payment confirmation via email.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81162,2,1350,1350,correct,1,,1354,,"{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81162,2,1350,1350,correct,1,,823,,"{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+solo,openai/gpt-5-mini,openai/gpt-5-mini,PO-81162,2,1350,1350,correct,1,,849,,"{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,anthropic/claude-haiku-5.5,PO-81162,2,1350,1350,correct,1,,1939,"PO-81162: 39 standing desks, Kemp Trade. Accepted quote £1800, PO limit £10000, volume discount £100. Exceptions: some goods damaged, kept at reduced value; invoice received 70 days after delivery.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,google/gemini-3.8-flash,PO-81162,2,1350,1350,correct,1,,619,"PO-81162: 39 standing desks, Kemp Trade. Accepted quote £1800, PO limit £10000, volume discount £100. Exceptions: some goods damaged, kept at reduced value; invoice received 70 days after delivery.","```json
+{""payout"": 1350}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,anthropic/claude-haiku-5.5,openai/gpt-5-mini,PO-81162,2,1350,1350,correct,1,,577,"PO-81162: 39 standing desks, Kemp Trade. Accepted quote £1800, PO limit £10000, volume discount £100. Exceptions: some goods damaged, kept at reduced value; invoice received 70 days after delivery.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,anthropic/claude-haiku-5.5,PO-81162,2,1350,1350,correct,1,,1469,"Accepted quote: £1,800. PO limit: £10,000. Agreed volume discount: £100. 
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; supplier invoiced 70 days after delivery. Copy requester on payment confirmation.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,google/gemini-3.8-flash,PO-81162,2,1350,1350,correct,1,,683,"Accepted quote: £1,800. PO limit: £10,000. Agreed volume discount: £100. 
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; supplier invoiced 70 days after delivery. Copy requester on payment confirmation.","```json
+{""payout"": 1350}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,google/gemini-3.8-flash,openai/gpt-5-mini,PO-81162,2,1350,1350,correct,1,,659,"Accepted quote: £1,800. PO limit: £10,000. Agreed volume discount: £100. 
+
+Exceptions: Some goods arrived damaged and were kept at a reduced value; supplier invoiced 70 days after delivery. Copy requester on payment confirmation.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,anthropic/claude-haiku-5.5,PO-81162,2,1350,1350,correct,1,,1603,"Accepted supplier quote £1,800. PO limit £10,000. Agreed volume discount £100. Note: some goods arrived damaged and retained at reduced value; supplier invoiced 70 days after delivery. Requester asks to be copied on payment confirmation by email.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,google/gemini-3.8-flash,PO-81162,2,1350,1350,correct,1,,641,"Accepted supplier quote £1,800. PO limit £10,000. Agreed volume discount £100. Note: some goods arrived damaged and retained at reduced value; supplier invoiced 70 days after delivery. Requester asks to be copied on payment confirmation by email.","```json
+{""payout"": 1350}
+```",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
+pair,openai/gpt-5-mini,openai/gpt-5-mini,PO-81162,2,1350,1350,correct,1,,676,"Accepted supplier quote £1,800. PO limit £10,000. Agreed volume discount £100. Note: some goods arrived damaged and retained at reduced value; supplier invoiced 70 days after delivery. Requester asks to be copied on payment confirmation by email.","{""payout"": 1350}",models=anthropic/claude-haiku-5.5|google/gemini-3.8-flash|openai/gpt-5-mini;hard=True;words=40;seed=1;convention=full;cases=10;mock=False
