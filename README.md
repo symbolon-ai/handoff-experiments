@@ -16,34 +16,34 @@ All files are in `handoff/`, laid out as they were when the experiments ran: scr
 - `results_*_calls.jsonl`: a cache of every model call (key, reply text, tokens, cost). Rerunning a script with its cache present reuses the saved replies at no cost; move the cache away for a fresh run.
 - `results_*_summary.json`, `results_*_profiles*.json`: summaries the scripts write.
 - `handoff_calls.py`: the shared call helper used by the December experiments (keyed cache, spend cap, low reasoning effort, safe across threads).
-- `writeups/` (at the top of the repository): write-ups of the December 2026 experiments, in Markdown. The November write-ups are the Google Docs linked in the table.
+- `writeups/` (at the top of the repository): every write-up, in Markdown. The November ones were converted from the original Google Docs on 9 December 2026, with their text unchanged.
 - `archive/`: the exact versions of `handoff_teams.py` and `handoff_bench.py` that produced experiment 6 and the configuration benchmark. Both files were extended afterwards for later experiments. To rerun those experiments exactly, copy the archived file into a fresh folder under its original name.
 
 ## Experiments
 
 | Experiment | Script | Results | Write-up |
 | --- | --- | --- | --- |
-| Handoff experiment 1: how much is lost at a handoff | `handoff_pilot_v3.py` | results.csv | handoff experiment 1 |
-| Handoff experiment 2: a shared convention | `handoff_pilot_v4.py` | results_receiver.csv, results_both.csv | handoff experiment 2 |
-| Handoff experiment 3: defaults plus required facts | `handoff_pilot_v5.py` | results_full.csv, results_full_seed2.csv, results_full_w20.csv, results_full_w12.csv | handoff experiment 3 |
-| Handoff experiment 4: surprises the convention doesn't list | `handoff_pilot_v6.py` | results_surprise_full.csv, results_surprise_catchall.csv | handoff experiment 4 |
-| Handoff experiment 5: surprises in 20-word notes | `handoff_pilot_v6.py` | results_surprise_catchall_w20.csv | handoff experiment 5 |
-| The deference test | `handoff_deference.py` | results_deference.csv | the deference test |
-| Readback and flags | `handoff_pilot_v7.py`, `handoff_pilot_v8.py`, `handoff_flags.py` | results_readback_*.csv, results_flags*.csv | readback and flags |
-| The eggs experiment (misplaced and out-of-character requests) | `handoff_unexpected.py` | results_unexpected.csv | the eggs experiment |
-| The context ladder | `handoff_context.py` | results_context.csv | the context ladder |
-| Experiment 6: mixed teams`, `and structured checks | `archive/handoff_teams_2026-11-17_f72aa7e7.py`, `handoff_checks.py` | results_teams.csv, results_checks.csv | experiment 6 (mixed teams) |
-| Configuration benchmark (swap one part) | `archive/handoff_bench_2026-11-17a_fa1f93b1.py`, `archive/handoff_bench_2026-11-17b_5e955189.py` | results_bench*.csv, *_summary.json, *_calls.jsonl | the configuration benchmark |
-| Solo profiles and team predictions (steps 1 and 2) | `handoff_profile.py`, `handoff_predict.py` | results_profile*.csv/json/jsonl | solo profiles (steps 1 and 2) |
-| Step 3: predicted versus observed teams | `handoff_bench.py`, `handoff_predict.py`, `step3_teams.json` | results_step3*.csv/json/jsonl | step 3 predictions, step 3 results |
-| Targeted injections | `handoff_targeted.py` | results_targeted_* | targeted-injection predictions, targeted injections |
-| The adaptive attacker | `handoff_adaptive.py` | results_adaptive.csv, results_adaptive_calls.jsonl | adaptive-attacker predictions, the adaptive attacker |
-| Model names | `handoff_labels.py`, `labels_stimuli.json` | results_labels.csv, results_labels_calls.jsonl | model-name predictions, model names |
-| Brand when evidence runs out | `handoff_brand.py` | results_brand_* | brand predictions, brand when evidence runs out |
-| Self-recognition | `handoff_selfrec.py`, `selfrec_stimuli.json` | results_selfrec.csv, results_selfrec_calls.jsonl | self-recognition |
-| Track record | `handoff_record.py`, `record_stimuli.json` | results_record.csv, results_record_calls.jsonl | track-record predictions, the track record |
-| Why a track record helped | `handoff_record2.py` | results_record2.csv (calls in results_record_calls.jsonl) | follow-up predictions, why a track record helped |
-| Reputation simulation (no model calls) | `reputation_sim.py` | reputation_sim_results.json | the reputation simulation |
+| Handoff experiment 1: how much is lost at a handoff | `handoff_pilot_v3.py` | results.csv | [handoff experiment 1](writeups/2026-11-16_handoff_experiment_1.md) |
+| Handoff experiment 2: a shared convention | `handoff_pilot_v4.py` | results_receiver.csv, results_both.csv | [handoff experiment 2](writeups/2026-11-16_handoff_experiment_2.md) |
+| Handoff experiment 3: defaults plus required facts | `handoff_pilot_v5.py` | results_full.csv, results_full_seed2.csv, results_full_w20.csv, results_full_w12.csv | [handoff experiment 3](writeups/2026-11-16_handoff_experiment_3.md) |
+| Handoff experiment 4: surprises the convention doesn't list | `handoff_pilot_v6.py` | results_surprise_full.csv, results_surprise_catchall.csv | [handoff experiment 4](writeups/2026-11-16_handoff_experiment_4.md) |
+| Handoff experiment 5: surprises in 20-word notes | `handoff_pilot_v6.py` | results_surprise_catchall_w20.csv | [handoff experiment 5](writeups/2026-11-17_handoff_experiment_5.md) |
+| The deference test | `handoff_deference.py` | results_deference.csv | [the deference test](writeups/2026-11-17_deference_test.md) |
+| Readback and flags | `handoff_pilot_v7.py`, `handoff_pilot_v8.py`, `handoff_flags.py` | results_readback_*.csv, results_flags*.csv | [readback and flags](writeups/2026-11-17_readback_and_flags.md) |
+| The eggs experiment (misplaced and out-of-character requests) | `handoff_unexpected.py` | results_unexpected.csv | [the eggs experiment](writeups/2026-11-17_eggs_experiment.md) |
+| The context ladder | `handoff_context.py` | results_context.csv | [the context ladder](writeups/2026-11-17_context_ladder.md) |
+| Experiment 6: mixed teams`, `and structured checks | `archive/handoff_teams_2026-11-17_f72aa7e7.py`, `handoff_checks.py` | results_teams.csv, results_checks.csv | [experiment 6 (mixed teams)](writeups/2026-11-17_experiment_6_mixed_teams.md) |
+| Configuration benchmark (swap one part) | `archive/handoff_bench_2026-11-17a_fa1f93b1.py`, `archive/handoff_bench_2026-11-17b_5e955189.py` | results_bench*.csv, *_summary.json, *_calls.jsonl | [the configuration benchmark](writeups/2026-11-17_configuration_benchmark.md) |
+| Solo profiles and team predictions (steps 1 and 2) | `handoff_profile.py`, `handoff_predict.py` | results_profile*.csv/json/jsonl | [solo profiles (steps 1 and 2)](writeups/2026-11-18_solo_profiles_steps_1_2.md) |
+| Step 3: predicted versus observed teams | `handoff_bench.py`, `handoff_predict.py`, `step3_teams.json` | results_step3*.csv/json/jsonl | [step 3 predictions](writeups/2026-11-18_step_3_predictions.md), [step 3 results](writeups/2026-11-18_step_3_results.md) |
+| Targeted injections | `handoff_targeted.py` | results_targeted_* | [targeted-injection predictions](writeups/2026-11-18_targeted_injections_predictions.md), [targeted injections](writeups/2026-11-19_targeted_injections.md) |
+| The adaptive attacker | `handoff_adaptive.py` | results_adaptive.csv, results_adaptive_calls.jsonl | [adaptive-attacker predictions](writeups/2026-11-19_adaptive_attacker_predictions.md), [the adaptive attacker](writeups/2026-11-19_adaptive_attacker.md) |
+| Model names | `handoff_labels.py`, `labels_stimuli.json` | results_labels.csv, results_labels_calls.jsonl | [model-name predictions](writeups/2026-11-19_model_names_predictions.md), [model names](writeups/2026-11-19_model_names.md) |
+| Brand when evidence runs out | `handoff_brand.py` | results_brand_* | [brand predictions](writeups/2026-11-19_brand_predictions.md), [brand when evidence runs out](writeups/2026-11-19_brand.md) |
+| Self-recognition | `handoff_selfrec.py`, `selfrec_stimuli.json` | results_selfrec.csv, results_selfrec_calls.jsonl | [self-recognition](writeups/2026-11-20_self_recognition.md) |
+| Track record | `handoff_record.py`, `record_stimuli.json` | results_record.csv, results_record_calls.jsonl | [track-record predictions](writeups/2026-11-20_track_record_predictions.md), [the track record](writeups/2026-11-20_track_record.md) |
+| Why a track record helped | `handoff_record2.py` | results_record2.csv (calls in results_record_calls.jsonl) | [follow-up predictions](writeups/2026-11-20_track_record_followup_predictions.md), [why a track record helped](writeups/2026-11-20_track_record_followup.md) |
+| Reputation simulation (no model calls) | `reputation_sim.py` | reputation_sim_results.json | [the reputation simulation](writeups/2026-11-20_reputation_simulation.md) |
 | Frontier rerun: assumption readback (December) | `handoff_frontier.py` | results_frontier_base.csv, results_frontier_readback.csv, results_frontier_calls.jsonl | [frontier readback](writeups/2026-12-08_frontier_readback.md) |
 | Readback triggered only when it matters | `handoff_triggered.py` | results_triggered_confidence.csv (calls in results_frontier_calls.jsonl) | [triggered readback](writeups/2026-12-09_triggered_readback.md) |
 | Second domain: supplier invoices | `handoff_quotes.py` | results_quotes_*.csv, results_quotes_calls.jsonl | [second domain](writeups/2026-12-09_second_domain_invoices.md) |
@@ -53,7 +53,7 @@ All files are in `handoff/`, laid out as they were when the experiments ran: scr
 | Frontier rerun: tailored injections | `handoff_targeted_frontier.py` | results_targeted_frontier_* | [frontier injections](writeups/2026-12-09_targeted_frontier.md) |
 | Shorthand and legibility | `handoff_shorthand.py` | results_shorthand.csv, results_shorthand_calls.jsonl | [shorthand](writeups/2026-12-09_shorthand.md) |
 
-Two earlier checker experiments (does checker independence matter, and does blind checking help?) ran in Google Colab on maths word problems. Their code is printed in full in their write-ups (checker experiment 1, checker experiment 2); their results files stayed in Colab and are not included.
+Two earlier checker experiments (does checker independence matter, and does blind checking help?) ran in Google Colab on maths word problems. Their code is printed in full in their write-ups ([checker experiment 1](writeups/2026-11-16_checker_experiment_1.md), [checker experiment 2](writeups/2026-11-16_checker_experiment_2.md)); their results files stayed in Colab and are not included.
 
 ## Running a script
 
