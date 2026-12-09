@@ -47,7 +47,7 @@ All files are in `handoff/`, laid out as they were when the experiments ran: scr
 | Frontier rerun: assumption readback (December) | `handoff_frontier.py` | results_frontier_base.csv, results_frontier_readback.csv, results_frontier_calls.jsonl | [frontier readback](writeups/2026-12-08_frontier_readback.md) |
 | Readback triggered only when it matters | `handoff_triggered.py` | results_triggered_confidence.csv (calls in results_frontier_calls.jsonl) | [triggered readback](writeups/2026-12-09_triggered_readback.md) |
 | Second domain: supplier invoices | `handoff_quotes.py` | results_quotes_*.csv, results_quotes_calls.jsonl | [second domain](writeups/2026-12-09_second_domain_invoices.md) |
-| A differently shaped task: incident triage | `handoff_triage.py` | results_triage.csv | [triage](writeups/2026-12-09_triage.md) |
+| A differently shaped task: incident triage | `handoff_triage.py` | results_triage.csv, results_triage_calls.jsonl | [triage](writeups/2026-12-09_triage.md) |
 | Longer chains | `handoff_chains.py` | results_chains.csv, results_chains_calls.jsonl | [chains](writeups/2026-12-09_chains.md) |
 | The permission test | `handoff_permission.py` | results_permission*.csv, results_permission*_calls.jsonl | [permission](writeups/2026-12-09_permission.md) |
 | Frontier rerun: tailored injections | `handoff_targeted_frontier.py` | results_targeted_frontier_* | [frontier injections](writeups/2026-12-09_targeted_frontier.md) |
