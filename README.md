@@ -2,6 +2,8 @@
 
 Experiments from Project Symbolon on how AI agents from different labs hand work to each other: what gets lost, what gets laundered, and which checks and conventions make handoffs safe.
 
+**Read the summary first:** [What AI agents leave unsaid](https://requisitefoolishness.substack.com/p/what-ai-agents-leave-unsaid) (Requisite Foolishness, December 2026) sets out the main findings, the five rules that came out of them, and how they fit with other work. This repository holds everything behind it.
+
 Every experiment hands a synthetic motor insurance claim from one model to another. A sender reads the claim file and writes a short handoff note; a settler works out the payout from the note; in later experiments a checker reviews the decision. Because each claim has a known right answer, every handoff can be scored exactly. Later experiments add scams, injected instructions, track records and brand names, and test which rules stop them.
 
 The write-ups linked below explain each experiment's design, results, predictions made before the run, and caveats. Each ends with a "To reproduce" section giving the exact script, its md5, the command and the outputs.
